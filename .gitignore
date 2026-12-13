@@ -7,4 +7,9 @@ __pycache__/
 *.pyo
 *.log
 .DS_Store
+docs/
+infra/
+CATALOG.json
+config.yaml
+TAXONOMY.yaml
 docs/palaestra-publish.md
