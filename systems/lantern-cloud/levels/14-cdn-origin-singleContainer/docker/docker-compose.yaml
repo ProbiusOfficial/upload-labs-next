@@ -1,0 +1,17 @@
+name: upload-labs-next-14-cdn-origin-singlecontainer
+services:
+  lantern-14-single:
+    build:
+      context: ../../..
+      dockerfile: levels/14-cdn-origin-singleContainer/docker/Dockerfile
+    image: upload-labs-next/lantern-14-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      CDN_PUBLIC_URL: "/cdn-edge"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18014}:80"
+    mem_limit: 512m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

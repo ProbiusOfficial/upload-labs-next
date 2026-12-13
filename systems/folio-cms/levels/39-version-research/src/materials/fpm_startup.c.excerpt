@@ -1,0 +1,18 @@
+	zend_first_try {
+		while (EXPECTED(fcgi_accept_request(request) >= 0)) {
+			char *primary_script = NULL;
+			request_body_fd = -1;
+			SG(server_context) = (void *) request;
+			CGIG(fcgi_logging_request_started) = false;
+			init_request_info();
+
+			fpm_request_info();
+
+			/* request startup only after we've done all we can to
+			 *            get path_translated */
+			if (UNEXPECTED(php_request_startup() == FAILURE)) {
+				fcgi_finish_request(request, 1);
+				SG(server_context) = NULL;
+				php_module_shutdown();
+				return FPM_EXIT_SOFTWARE;
+			}

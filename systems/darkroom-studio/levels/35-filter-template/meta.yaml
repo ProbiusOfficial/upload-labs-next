@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/35-filter-template"
+title: "35 滤镜模板"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Ruby"
+  - "ImageMagick"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/darkroom-35:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18635
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/darkroom-studio"
+  dockerfile: "levels/35-filter-template/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/darkroom-studio/levels/35-filter-template"
+  sha256: "e994c6ec649a34abaa041a332c6abb3cb27ec8c75e146908d481706fea5c523f"
+notes: null

@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/13-chunked-upload"
+title: "13 大文件分片"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Node.js 22"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/lantern-13:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8113
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/lantern-cloud"
+  dockerfile: "levels/13-chunked-upload/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/lantern-cloud/levels/13-chunked-upload"
+  sha256: "35dacbbbe09c2e5e3b6faa35b13b6624dfc9f353bd3e6a20bde48c712ae33811"
+notes: "原多服务关；singleContainer 变体待补。"

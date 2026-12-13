@@ -1,0 +1,5 @@
+{
+  "context": "systems/ingot-repo",
+  "dockerfile": "levels/27-ingest-scan/docker/Dockerfile",
+  "image": "upload-labs-next/ingot-27:1"
+}

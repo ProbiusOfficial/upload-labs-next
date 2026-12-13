@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/37-outbound-share-singleContainer"
+title: "37 对外分享（单容器）"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Python 3.13"
+  - "Ghostscript 10.05"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/prism-37-single:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18037
+  memoryMb: 1024
+  cpu: 2
+  buildContext: "systems/prism-delivery"
+  dockerfile: "levels/37-outbound-share-singleContainer/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/prism-delivery/levels/37-outbound-share-singleContainer"
+  sha256: null
+notes: "原多服务关 systems/prism-delivery/levels/37-outbound-share 的单容器变体：四个站点（print/mail/wiki/lab）同容器四进程，网关暴露 80→8080 并以 /print、/mail、/wiki、/lab 前缀区分；原 37-print-safe 修复对照按变体约定不携带。-dNOSAFER 内核行为不变。平台使用本变体。"

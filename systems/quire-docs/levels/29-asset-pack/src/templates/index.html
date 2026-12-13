@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}作业列表 · Quire Docs{% endblock %}
+{% block breadcrumb %}作业列表{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>打包作业</h3>
+  <p style="color:var(--text-secondary)" id="quota-line">正在读取配额统计…</p>
+  {% if jobs %}
+  <table class="qd-table">
+    <thead><tr><th>编号</th><th>包名</th><th>压缩大小</th><th>展开大小</th><th>文件数</th><th>耗时</th><th>状态</th><th>错误日志</th><th>操作</th></tr></thead>
+    <tbody>
+      {% for j in jobs %}
+      <tr>
+        <td>#{{ j.id }}</td>
+        <td>{{ j.name }}</td>
+        <td>{{ j.compressed_size }}</td>
+        <td>{{ j.written_size }}</td>
+        <td>{{ j.file_count }}</td>
+        <td>{{ j.duration_ms }} ms</td>
+        <td>{{ j.status }}</td>
+        <td>{{ j.error or '' }}</td>
+        <td>{% if j.status == 'done' %}<a href="/download/{{ j.id }}">下载</a>{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p style="color:var(--text-secondary)">还没有打包作业。到「素材打包」上传一个 .tar.gz 素材包试试。</p>
+  {% endif %}
+</div>
+<script>
+qd.api('/api/quota').then(function(q){
+  document.getElementById('quota-line').textContent =
+    '作业区容量 ' + qd.fmtBytes(q.workspace_total) + '，剩余 ' + qd.fmtBytes(q.workspace_free) +
+    '；上传上限 ' + qd.fmtBytes(q.upload_gate) + '；累计 ' + q.job_count + ' 个作业';
+}).catch(function(){});
+</script>
+{% endblock %}

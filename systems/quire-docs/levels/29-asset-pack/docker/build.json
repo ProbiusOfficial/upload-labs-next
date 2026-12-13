@@ -1,0 +1,5 @@
+{
+  "context": "systems/quire-docs/levels/29-asset-pack",
+  "dockerfile": "docker/Dockerfile",
+  "image": "upload-labs-next/quire-29:1"
+}

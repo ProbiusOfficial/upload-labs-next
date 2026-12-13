@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/32-metadata-sync"
+title: "32 元数据同步"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Node.js 22"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/lantern-32:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8132
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/lantern-cloud"
+  dockerfile: "levels/32-metadata-sync/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/lantern-cloud/levels/32-metadata-sync"
+  sha256: "2c6938f8ef53d33f15f6dd1e2bafaf9d072768c7f5de0c1d7e7a66e18f0b048a"
+notes: null

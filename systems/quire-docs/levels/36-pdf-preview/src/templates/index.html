@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}转换作业 · Quire Docs{% endblock %}
+{% block breadcrumb %}转换作业{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>PDF 预览作业</h3>
+  <p style="color:var(--text-secondary)">渲染引擎：GPL Ghostscript {{ engine }}</p>
+  {% if jobs %}
+  <table class="qd-table">
+    <thead><tr><th>编号</th><th>文档</th><th>页数</th><th>耗时</th><th>状态</th><th>说明</th></tr></thead>
+    <tbody>
+      {% for j in jobs %}
+      <tr>
+        <td><a href="/jobs/{{ j.id }}">#{{ j.id }}</a></td>
+        <td>{{ j.name }}</td>
+        <td>{{ j.pages }}</td>
+        <td>{{ j.duration_ms }} ms</td>
+        <td>{{ j.status }}</td>
+        <td>{{ j.error or '' }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p style="color:var(--text-secondary)">还没有转换作业。到「PDF 预览」上传一个 PDF 文档试试。</p>
+  {% endif %}
+</div>
+{% endblock %}

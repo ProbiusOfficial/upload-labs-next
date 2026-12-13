@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}文件列表 · Quire Docs{% endblock %}
+{% block breadcrumb %}文件列表{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>共享文件</h3>
+  <form method="get" action="/search" style="margin-bottom:16px">
+    <input class="qd-input" type="text" name="q" placeholder="按分享者搜索" style="max-width:280px">
+  </form>
+  {% if shares %}
+  <table class="qd-table">
+    <thead><tr><th>分享</th><th>分享者</th><th>浏览次数</th><th>时间</th></tr></thead>
+    <tbody>
+      {% for s in shares %}
+      <tr>
+        <td><a href="/view/{{ s.token }}">查看文件</a></td>
+        <td>{{ s.uploader }}</td>
+        <td>{{ s.views }}</td>
+        <td>{{ s.created_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p style="color:var(--text-secondary)">还没有共享。到「上传分享」上传一个 tar 归档试试。</p>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,3687 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": null,
+  "sourceArchiveLabel": "public",
+  "generatedAt": "2026-12-08T10:06:54.076822+00:00",
+  "crossCatalogDuplicates": [],
+  "exclusions": {
+    "manifest": "GZCTF-EXCLUSIONS.json",
+    "count": 0,
+    "ids": []
+  },
+  "totals": {
+    "challenges": 48,
+    "batches": 1,
+    "withDocker": 48,
+    "withRuntime": 48,
+    "withWriteup": 48,
+    "withAttachments": 0,
+    "withBankId": 0,
+    "withVerifiedBankId": 0,
+    "withScore": 0,
+    "withDifficulty": 0,
+    "tagsPending": 0,
+    "bytes": 0,
+    "byMode": {
+      "jeopardy": 48
+    },
+    "byCategory": {
+      "Web": 48
+    },
+    "complete": 0,
+    "partial": 0,
+    "blocked": 0,
+    "aliases": 0,
+    "duplicates": 0,
+    "excluded": 0,
+    "orphans": 0,
+    "events": 0,
+    "challengeEventLinks": 0,
+    "multiEventChallenges": 0,
+    "withoutEvent": 48
+  },
+  "events": [],
+  "challenges": [
+    {
+      "id": "jeopardy/upload-labs-next/01-media-library",
+      "title": "01 媒体库",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/01-media-library",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-01:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8081,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/01-media-library/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/01-media-library",
+        "sha256": "e59b940a0188027a44bdf7cccf38b676ecc96ecd32992176b3fe22fa638da775"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T07:56:03.544563+00:00",
+      "fingerprint": "b866681b4c5a158bf1b4107ceff05a57f8b1e957f23592d097d3b34198dd0c23",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/02-theme-market",
+      "title": "02 主题市场",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/02-theme-market",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-02:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8082,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/02-theme-market/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/02-theme-market",
+        "sha256": "ae469e71e98634b0cf64bb188f66fae3291a13df41b39a108f95575374d76989"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "39af97593b3c215128a3e9a012b1e5de1fb256ed282e263cc1026a3d75badf70",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/03-plugin-config",
+      "title": "03 插件配置",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/03-plugin-config",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-03:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8083,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/03-plugin-config/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/03-plugin-config",
+        "sha256": "0b6f35ccd9b2cacdf051df0232a7c1202a196334996285f41094e37076829243"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "3526673a65d201cb45d09533f824fd1cb26160e282d22fdc4378243557125aab",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/06-instant-upload",
+      "title": "06 素材秒传",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/06-instant-upload",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-06:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8086,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/06-instant-upload/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/06-instant-upload",
+        "sha256": "fdade93ef77a93f731a02a6338ae5e18fa7c86517891bef89ff4df2e2a83ae61"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "ea174b10504b432f382509062a6937caa95fdd3b4edbc8d45711f354f9a69e91",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/07-cover-studio",
+      "title": "07 封面工坊",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/07-cover-studio",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-07:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8087,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/07-cover-studio/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/07-cover-studio",
+        "sha256": "3d38dd6d9797a5010d470eb8dfca7c2775bf45fc818798d8e93a4d13cc74a5ff"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "81fd8c15a57bf569e9cf1ee04b735ee8ab1ae3fdfdfd3d7ec928c068c3cbad32",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/08-config-import",
+      "title": "08 配置导入",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/08-config-import",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-08:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8108,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/08-config-import/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/08-config-import",
+        "sha256": "4dec11ea8cb1fcf52264bf628b4aabfcde09b54f484ea4dc396a17c9fe548b9f"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "2309d755fdd6e568b7d2d2dd3b172436345ed9d35e2014169424a1656ea3227a",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/09-feedback",
+      "title": "09 反馈表单",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/09-feedback",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-09-waf:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8089,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/09-feedback/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/09-feedback",
+        "sha256": "9556a11e66208ab030b83e5d875c6166d1cf3271bde89ef85e64b1b5f45b7bd6"
+      },
+      "notes": "原多服务关；singleContainer 变体见同级目录。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "c10a9fa53ea1d6acd91cb7ac53091463f667e4d61cd073f0b26bc2ce52ab5a0c",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/10-avatar-upload",
+      "title": "10 头像上传",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/10-avatar-upload",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-10:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8110,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/10-avatar-upload/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/10-avatar-upload",
+        "sha256": "9341a58caa2f7292b78dd0a17ebfb3ca06f6f56da7d32ca6b49bc5f19492ed88"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "0886bb13bea910a407a10b16ef48c3e269706bccf3820c1f30f19221493baac0",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/11-file-hosting",
+      "title": "11 文件托管",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/11-file-hosting",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-11:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8111,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/11-file-hosting/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/11-file-hosting",
+        "sha256": "b4033a070475256f52a5a60236f5e8ed8a5ae69f950258a4e80574a4b3c0b1e0"
+      },
+      "notes": "原多服务关；singleContainer 变体见同级目录。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "2902878d5b1f2173bd8df989de320bad31bb3f4277207911c09e5fb560f1fb68",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/12-multi-upload",
+      "title": "12 批量上传",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/12-multi-upload",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-12:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8112,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/12-multi-upload/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/12-multi-upload",
+        "sha256": "f6f209937ea6769a4ed02ee2d9d65f36042b83eb736f68e1ccb9c0ecb0a47908"
+      },
+      "notes": "原多服务关；singleContainer 变体待补。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "a9ac47c7a4b79f8872bc4ca9f01dbdbe795406b4fabfd40a5ce73b6358906c3c",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/13-chunked-upload",
+      "title": "13 大文件分片",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/13-chunked-upload",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-13:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8113,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/13-chunked-upload/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/13-chunked-upload",
+        "sha256": "35dacbbbe09c2e5e3b6faa35b13b6624dfc9f353bd3e6a20bde48c712ae33811"
+      },
+      "notes": "原多服务关；singleContainer 变体待补。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "f81f722dd2741000f5c2ab29510ab8cdc672ca40879b1a89a1e951454dba54ae",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/14-cdn-origin",
+      "title": "14 CDN 回源",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/14-cdn-origin",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-14:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8114,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/14-cdn-origin/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/14-cdn-origin",
+        "sha256": "5a0aee1b48e9a9db2e493fd64af3c1e5b2e967277e4c1c62ecad831406e9dad6"
+      },
+      "notes": "原多服务关；singleContainer 变体待补。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "abcf4e1a11e6be720a6b8af8bf8d3b2a386515f1811094920a07e1f39ee174e5",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/15-static-cgi",
+      "title": "15 静态资源",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/15-static-cgi",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-15-php:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8095,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/15-static-cgi/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/15-static-cgi",
+        "sha256": "4ff68c6dd4c686d1001e5887d3f02041c82df1021691855eabb2d03a8b1d5108"
+      },
+      "notes": "原多服务关；singleContainer 变体待补。",
+      "updatedAt": "2026-12-08T09:10:01.660281+00:00",
+      "fingerprint": "a042ad071b2ed52d9c856f36ac2ad67950958420242aae0f05c40abbb84f5e5b",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/18-batch-import",
+      "title": "18 批量导入",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/18-batch-import",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-18:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18218,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/18-batch-import/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/18-batch-import",
+        "sha256": "e42f6c1cb81c22befe54cc04da8d8a4c7a8d2978fd976426d2226a4f9a611fc7"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "851d00210a7bc69684d8791f1680e3a142da04e21ef88f9951c2b00a27a5c44e",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/19-link-import",
+      "title": "19 链接导入",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/19-link-import",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-19:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8119,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/19-link-import/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/19-link-import",
+        "sha256": "a74ef72f5a244206943bf222f5f16c59f6f88baafe33e78b507eddf0a3ba0ef3"
+      },
+      "notes": "原多服务关；singleContainer 变体见同级目录。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "3d57e462de9db4f44538d75790cbf8197a362cba1dfa5a0edf5b03014d6374fa",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/20-app-deploy",
+      "title": "20 应用部署",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/20-app-deploy",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-20:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18220,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/20-app-deploy/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/20-app-deploy",
+        "sha256": "8601a3d3af40e767bf46e742e5da6ef24c791532ebf8b2a680d38ef3b75b87be"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "2f330b06b2bfa77175f6e8883427067cf847c9fb23ee3eea5caa3cd4d19dfb43",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/21-custom-mapping",
+      "title": "21 自定义映射",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/21-custom-mapping",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-21:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18221,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/21-custom-mapping/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/21-custom-mapping",
+        "sha256": "5e61288c2f9bbc5ebbfe91a5f39120ae3b1cc48a791c87434f7e2c6aff4ffd3c"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "3787ad953aa30781fb92755bcc4b576bb4d698349048ea6e722677dc70ad7fc4",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/22-session-refresh",
+      "title": "22 会话与刷新",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/22-session-refresh",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-22:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18222,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/22-session-refresh/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/22-session-refresh",
+        "sha256": "a64a53647edb8f79bff0b8b844fecfd6e377020855e617ae81af10856b8edf86"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "718ae6c02d61c97d179f18b950bc0ecad5494042b7d940a5aca91e0bc297c7c8",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/23-bulk-import",
+      "title": "23 批量导入",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/23-bulk-import",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-23:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18323,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/23-bulk-import",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/23-bulk-import",
+        "sha256": "872a4832f320c047f5f291a6845fdbca139adb3d7f95a5135e739e1f520e2758"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "a810726a4b9e6353db2b1532e44d582777eb5af4b884fd9c34ac371914a84586",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/24-backup-restore",
+      "title": "24 备份恢复",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/24-backup-restore",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-24:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18324,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/24-backup-restore",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/24-backup-restore",
+        "sha256": "ea4000ec6f8e4d8b0c5695f3ce40fd0d88c431562a28de3bde61235af62d8935"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "e127c28b2d7130eab4489158c82758897a6afa4b584f8c3a78787b92fe699fc2",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/25-directory-sync",
+      "title": "25 目录同步",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/25-directory-sync",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-25:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8125,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/25-directory-sync/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/25-directory-sync",
+        "sha256": "9c5f8bdec03158727ff73de5efc3766d477814516bec7d76a01f19521616f1e4"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "fa160a8e72b15106ac05b10192d748f7b9fd0aab989411dfabae55b43fcea5d9",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/26-format-convert",
+      "title": "26 格式转换包",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/26-format-convert",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-26:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18326,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/26-format-convert",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/26-format-convert",
+        "sha256": "387bc5267d7a2302c271a2cd74322608ec1fca0efcad143868da18a1193d245c"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "e28f6361a0ca4592b360c7c40907a7d0e4b9670d328328ebf2fec4fba8c272bf",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/27-ingest-scan",
+      "title": "27 入库扫描",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/27-ingest-scan",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Rust"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/ingot-27:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18427,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/ingot-repo",
+        "dockerfile": "levels/27-ingest-scan/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/ingot-repo/levels/27-ingest-scan",
+        "sha256": "70082887cef0a4eabdb67498a8e15220ca6e553ff86a31939adfc0b120b41810"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "70e17cacce3f71b0e4d0d47d73b16a0e1911be63816e8c342db1c09738590fad",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/28-index-rebuild",
+      "title": "28 索引重建",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/28-index-rebuild",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Rust"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/ingot-28:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18428,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/ingot-repo",
+        "dockerfile": "levels/28-index-rebuild/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/ingot-repo/levels/28-index-rebuild",
+        "sha256": "04fccde98c40f771770e2f55350e4c49b112aee6179b9274652ac0ee587409f8"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "cd3268537516a8adbf6b6487d10e313b0dcef791fe6529dfd6d4efd5a38a4c98",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/29-asset-pack",
+      "title": "29 素材打包",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/29-asset-pack",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-29:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18329,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/29-asset-pack",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/29-asset-pack",
+        "sha256": "408694b138b550c8dbba88ec2124c60db5744687fde417f67c51fef2327424f9"
+      },
+      "notes": "flag 注入 /flag（444）；判定接口 GET /api/check：存在 status=failed、written_size>=64MB 且展开/压缩比>=100 的作业时返回 /flag 内容，否则 403。解包循环内置 96MB 软配额，平台未挂 tmpfs 时同样触发失败；资源耗尽仍按原标准量化断言，平台走 flag 提交。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "8301064c5741995af5569a0f738dbaaf477a453d2ab51f64409fe0d0a8b2f424",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/30-file-list",
+      "title": "30 文件列表",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/30-file-list",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-30:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18330,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/30-file-list",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/30-file-list",
+        "sha256": "0b9ef4a7327c72b833621d82b6314203d34b0ea4dd19583c431aa41397d23e92"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "7e37d646198e1341243bd340c74bd7d844ab381969557a50ce4c57bf6360b66a",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/31-config-snapshot",
+      "title": "31 配置快照",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/31-config-snapshot",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Go"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/loom-31:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18531,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/loom-files",
+        "dockerfile": "levels/31-config-snapshot/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/loom-files/levels/31-config-snapshot",
+        "sha256": "38c077b1c7fa16cf3981d137628ebbd54f7af4b2285ad31fe9be58f01422bb3e"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "628e953af78ad7fdd2b189d3f4697066114a2b068f6fa7b135129f9ab18702ea",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/32-metadata-sync",
+      "title": "32 元数据同步",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/32-metadata-sync",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-32:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8132,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/32-metadata-sync/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/32-metadata-sync",
+        "sha256": "2c6938f8ef53d33f15f6dd1e2bafaf9d072768c7f5de0c1d7e7a66e18f0b048a"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "fe3fb75672179711c4824ba85d0bdb1dfeb2d516d7a89accd548b55588931626",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/35-filter-template",
+      "title": "35 滤镜模板",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/35-filter-template",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Ruby",
+        "ImageMagick"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/darkroom-35:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18635,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/darkroom-studio",
+        "dockerfile": "levels/35-filter-template/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/darkroom-studio/levels/35-filter-template",
+        "sha256": "e994c6ec649a34abaa041a332c6abb3cb27ec8c75e146908d481706fea5c523f"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "403b300ec516c569472caabd370b89f273eb951d707832712261f05d1de79fa1",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/36-pdf-preview",
+      "title": "36 PDF 预览",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/36-pdf-preview",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/quire-36:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18336,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/quire-docs/levels/36-pdf-preview",
+        "dockerfile": "docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/quire-docs/levels/36-pdf-preview",
+        "sha256": "a94626b55407dc1eb7abefa69d365b397fb4122da4897cfa90bdbd1bbfa160c2"
+      },
+      "notes": "研究关；按用户决定以 check 验证后输出 flag 的方式上架。flag 注入 /flag（644）；判定接口 POST /api/sandbox-check：提交尝试访问本地文件的 .ps 样张，渲染引擎以 invalidfileaccess 拒绝时返回 /flag 内容，正常渲染返回 403。CVE-2026-125396 缺 PoC，仍标待复现，不冒称复现。",
+      "updatedAt": "2026-12-08T09:09:52.496601+00:00",
+      "fingerprint": "99cc4dd125133c9c1b9d913de53bcf84217e19374eab8c2e39814852d489bf96",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/37-outbound-share",
+      "title": "37 对外分享",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/37-outbound-share",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.12",
+        "Ghostscript"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/prism-37:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18737,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/prism-delivery",
+        "dockerfile": "levels/37-outbound-share/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/prism-delivery/levels/37-outbound-share",
+        "sha256": "f87165ec4d9ab0b04b389df70c619298608200bd70199a845a56e148c92a8cdd"
+      },
+      "notes": "原多服务关；singleContainer 变体待补。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "47a1c2336ed022958a554d7e3d1c09f8118ac9049da41b4379d15e588d78f6dc",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/38-resumable",
+      "title": "38 断点续传",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/38-resumable",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-38:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8138,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/38-resumable/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/38-resumable",
+        "sha256": "36a532317337956c7d083d01099c41873f2d1cc61ad8982cf46d3c0425b3aff8"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "de24ce34f244652ea4b4c46d7b0108cba2b01e8f3eecb9b1b57695b650eb69c1",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/39-version-research",
+      "title": "39 系统更新",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/39-version-research",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-39:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8139,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/39-version-research/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/39-version-research",
+        "sha256": "a7d325f1120b9eec31b211aa0855ad1d142ad0fda9fe6dfa3e6f1d06520201b0"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "7c6cc600a36b3cc9c1d1dedee74c27671522f70b32fed419eac1539bf82473c2",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/40-connector-console",
+      "title": "40 连接器管理",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/40-connector-console",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-40:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18240,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/40-connector-console/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/40-connector-console",
+        "sha256": "7beda43ba63d56cc1f0e6ff2576915a3de2d813adaf16f6fba16192ab313c663"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "b33ce1a53559a2963d1d04a7dcf74927ee5c80302196019445785231285fa9bf",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/41-opcache",
+      "title": "41 缓存预热",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/41-opcache",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-41:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8141,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/41-opcache/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/41-opcache",
+        "sha256": "3490546d3704ade4d741ed9f81c9fe02fae339afe73bcfbb803deb369d8cd2b0"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "6d3ded5ea262ac80f2107ee9bd53aa1d1396a58151de65516c82954a5796ec28",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/42-cron-jobs",
+      "title": "42 定时任务",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/42-cron-jobs",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Linux",
+        "cron"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/nightshift-42:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18842,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/nightshift-agent",
+        "dockerfile": "levels/42-cron-jobs/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/nightshift-agent/levels/42-cron-jobs",
+        "sha256": "81b32f0cd181a7f31f0d6d219106173851a7b49dd14c159437267408db026232"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "33d58029c10d2db4370d6d0053e962dd52928e4abfee82b897270483cdb8eacd",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/43-final-exam",
+      "title": "43 综合考核",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/43-final-exam",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4",
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/arena-43:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18943,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/arena",
+        "dockerfile": "levels/43-final-exam/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/arena/levels/43-final-exam",
+        "sha256": "b5fa3ebc1e196e8330b104764fc2f117a94690befb59a8c40f8079d7b2eda30b"
+      },
+      "notes": "原多组件关；形态待用户确认，未创建 singleContainer 变体。",
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "ed865495771d2684432cca5e94a1f9934e100d21a7f54ecfa6ad1766f6b22637",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/44-svg-thumb",
+      "title": "44 缩略图生成",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/44-svg-thumb",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-44:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 8144,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/44-svg-thumb/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/44-svg-thumb",
+        "sha256": "a06c008dfc9b02a07021d95274b8a5b839f2df5a64aaf5c5cf9bae932312cdaf"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:09:52.492601+00:00",
+      "fingerprint": "4ddb212153d3f06ce7962255a2b53a3bd457f10d37d01b60da0ab40312ada7e7",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/17a-ticket-attach",
+      "title": "17A 工单附件",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/17a-ticket-attach",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Java 17",
+        "Tomcat 9"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/anvil-17a:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18217,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/anvil-ops",
+        "dockerfile": "levels/17A-ticket-attach/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/anvil-ops/levels/17A-ticket-attach",
+        "sha256": "7ec4f99aeefab135660a73e74054257aac184570c7e6214f7f5a402b75bf5067"
+      },
+      "notes": null,
+      "updatedAt": "2026-12-08T09:12:01.612118+00:00",
+      "fingerprint": "9a9369332739b80140e07f9cc20919fa7d61e938d7426f8f1ce99c3961604c0f",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/09-feedback-singleContainer",
+      "title": "09 反馈表单（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/09-feedback-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4",
+        "Python 3.12"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-09-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18089,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/09-feedback-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/09-feedback-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/folio-cms/levels/09-feedback 的单容器变体：前置检查与 PHP 业务同容器双进程，对外仅暴露 8000。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:15:27.977046+00:00",
+      "fingerprint": "65e54257fccce96b7da807e5a1024ab3d7dd61942f1ae25456434e164a7e8a0d",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/11-file-hosting-singleContainer",
+      "title": "11 文件托管（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/11-file-hosting-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 18",
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-11-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18011,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/11-file-hosting-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/11-file-hosting-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/lantern-cloud/levels/11-file-hosting 的单容器变体：Apache/PHP 分享站点 + Node 应用 + 入口网关同容器，对外仅暴露 8080。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:18:39.350560+00:00",
+      "fingerprint": "e39b5bce7d8714f6294f59d85d3a75580f055be23a7e4ae351bfc5a34a7dbcb9",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/12-multi-upload-singleContainer",
+      "title": "12 批量上传（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/12-multi-upload-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 18",
+        "PHP 8.3",
+        "Apache 2.4"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-12-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18012,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/12-multi-upload-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/12-multi-upload-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/lantern-cloud/levels/12-multi-upload 的单容器变体：Apache/PHP 交付站点 + Node 应用 + 入口网关同容器，对外仅暴露 8080。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:22:02.059741+00:00",
+      "fingerprint": "3805b1a98f26c6fb2f25b7158e8d52504b4428cc3cde6d0f4034a7653ab144f0",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/13-chunked-upload-singleContainer",
+      "title": "13 大文件分片（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/13-chunked-upload-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 20",
+        "PHP 8.3",
+        "Apache 2.4",
+        "nginx + njs"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-13-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18013,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/13-chunked-upload-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/13-chunked-upload-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/lantern-cloud/levels/13-chunked-upload 的单容器变体：Apache/PHP 交付站点 + Node 上传服务 + nginx/njs 网关同容器，对外仅暴露 8080。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:34:08.251284+00:00",
+      "fingerprint": "f3f15f0de5e8efd5690ff193ace795d6e9b687559d9b1fb1256a26ece79bd0d3",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/14-cdn-origin-singleContainer",
+      "title": "14 CDN 回源（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/14-cdn-origin-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Node.js 22",
+        "nginx 1.26"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/lantern-14-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18014,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/lantern-cloud",
+        "dockerfile": "levels/14-cdn-origin-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/lantern-cloud/levels/14-cdn-origin-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/lantern-cloud/levels/14-cdn-origin 的单容器变体：Node 应用 + nginx 边缘节点同容器，对外仅暴露 80；边缘静态路径改为同源 /cdn-edge，原严格模式对照容器按变体约定不携带。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:29:57.195877+00:00",
+      "fingerprint": "c8d9c17f21998e8a3e2c2bba1feb63b1644046e4c772c6e169f0101571e16a43",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/15-static-cgi-singleContainer",
+      "title": "15 静态资源（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/15-static-cgi-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Apache HTTPD 2.4.49",
+        "PHP 8.3 FPM"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-15-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18015,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/15-static-cgi-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/15-static-cgi-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/folio-cms/levels/15-static-cgi 的单容器变体：真实 Apache 2.4.49 与 PHP 8.3 FPM 同容器，对外仅暴露 80；原 2.4.51 修复对照容器按变体约定不携带。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:37:08.776933+00:00",
+      "fingerprint": "ab3795856321c2ff858402362392b8e8c225dbda7c0562f88f93ba0d18594f8d",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/19-link-import-singleContainer",
+      "title": "19 链接导入（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/19-link-import-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "PHP 8.3",
+        "Apache 2.4",
+        "nginx 1.22"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/folio-19-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18019,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/folio-cms",
+        "dockerfile": "levels/19-link-import-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/folio-cms/levels/19-link-import-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/folio-cms/levels/19-link-import 的单容器变体：Apache 业务 + nginx 图库同容器，nginx 8000 统一入口，/partner/ 为图库预览。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:17:00.221913+00:00",
+      "fingerprint": "b33159a0a76905286693cca67c3d92c0cef86b6e6603bad129bb804d5c881994",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/37-outbound-share-singleContainer",
+      "title": "37 对外分享（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/37-outbound-share-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.13",
+        "Ghostscript 10.05"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/prism-37-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18037,
+        "memoryMb": 1024,
+        "cpu": 2,
+        "buildContext": "systems/prism-delivery",
+        "dockerfile": "levels/37-outbound-share-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/prism-delivery/levels/37-outbound-share-singleContainer",
+        "sha256": null
+      },
+      "notes": "原多服务关 systems/prism-delivery/levels/37-outbound-share 的单容器变体：四个站点（print/mail/wiki/lab）同容器四进程，网关暴露 80→8080 并以 /print、/mail、/wiki、/lab 前缀区分；原 37-print-safe 修复对照按变体约定不携带。-dNOSAFER 内核行为不变。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:41:29.011937+00:00",
+      "fingerprint": "322910b8531085eed8b7f41e5452c7abb43686a29fcaeaf48cc522567ad9dcf8",
+      "events": []
+    },
+    {
+      "id": "jeopardy/upload-labs-next/43-final-exam-singleContainer",
+      "title": "43 综合考核（单容器）",
+      "mode": "jeopardy",
+      "category": "Web",
+      "sourceType": "DynamicContainer",
+      "gcId": null,
+      "specialMode": null,
+      "batch": {
+        "id": "upload-labs-next",
+        "name": "upload-labs-next"
+      },
+      "sourcePath": "challenges/jeopardy/upload-labs-next/43-final-exam-singleContainer",
+      "tags": [
+        "web/file-upload",
+        "web"
+      ],
+      "tagsPending": false,
+      "flagFormat": null,
+      "score": null,
+      "anchor": null,
+      "difficulty": null,
+      "gates": {
+        "needsCode": null,
+        "needsDebugger": null,
+        "chainDepth": null,
+        "needsDomain": null,
+        "antiAnalysis": null,
+        "timeToSolve": null
+      },
+      "stack": [
+        "Python 3.13",
+        "Ghostscript 10.05"
+      ],
+      "source": {
+        "name": "upload-labs-next",
+        "url": null,
+        "games": null
+      },
+      "platform": {
+        "bankId": null,
+        "state": "local",
+        "blockedReason": null,
+        "verified": false
+      },
+      "assets": {
+        "docker": true,
+        "image": "upload-labs-next/arena-43-single:1",
+        "attachments": 0,
+        "bytes": 0,
+        "writeup": true
+      },
+      "deploymentType": null,
+      "deploymentPackageId": null,
+      "layers": null,
+      "targetScope": null,
+      "runtime": {
+        "port": 18043,
+        "memoryMb": 512,
+        "cpu": 1,
+        "buildContext": "systems/arena",
+        "dockerfile": "levels/43-final-exam-singleContainer/docker/Dockerfile",
+        "flagInjection": "PALA_FLAG > FLAG > LAB_FLAG"
+      },
+      "completeness": null,
+      "provenance": {
+        "archivedAt": "2026-12-08",
+        "archivedBy": "upload-labs-next",
+        "sourcePath": "systems/arena/levels/43-final-exam-singleContainer",
+        "sha256": null
+      },
+      "notes": "原关 systems/arena/levels/43-final-exam 的单容器变体。原关四组件（文件分享/仓库入库/转换队列/容器健康）本就是同一 arena.py 进程内的逻辑分区，compose 仅一个服务；本变体独立打包镜像 arena-43-single:1、端口 18043、独立数据卷与服务名，业务逻辑与原关一致。平台使用本变体。",
+      "updatedAt": "2026-12-08T09:42:41.625450+00:00",
+      "fingerprint": "336194d53f8fdee8048fd131b3efd3189ffc1c3f17a61236550d377b4eb4c334",
+      "events": []
+    }
+  ],
+  "duplicates": [],
+  "aliases": {},
+  "duplicateGroups": []
+}

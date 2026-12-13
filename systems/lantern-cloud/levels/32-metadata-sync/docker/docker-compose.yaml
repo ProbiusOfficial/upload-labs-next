@@ -1,0 +1,16 @@
+name: upload-labs-next-32-metadata-sync
+services:
+  lantern-32:
+    build:
+      context: ../../..
+      dockerfile: levels/32-metadata-sync/docker/Dockerfile
+    image: upload-labs-next/lantern-32:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8132}:8080"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

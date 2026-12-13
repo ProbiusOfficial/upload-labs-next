@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}首页 · Quire Docs{% endblock %}
+{% block breadcrumb %}首页{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>解包作业</h3>
+  {% if jobs %}
+  <table class="qd-table">
+    <thead><tr><th>编号</th><th>包名</th><th>完整性校验</th><th>引擎识别</th><th>状态</th><th>时间</th></tr></thead>
+    <tbody>
+      {% for j in jobs %}
+      <tr>
+        <td><a href="/jobs/{{ j.id }}">#{{ j.id }}</a></td>
+        <td>{{ j.name }}</td>
+        <td>{{ j.integrity }}</td>
+        <td>{{ j.engine }}</td>
+        <td>{{ j.status }}</td>
+        <td>{{ j.created_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p style="color:var(--text-secondary)">还没有解包作业。到「格式转换」上传一个文档转换包试试。</p>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+name: upload-labs-next-06-instant-upload
+services:
+  folio-06:
+    build:
+      context: ../../..
+      dockerfile: levels/06-instant-upload/docker/Dockerfile
+    image: upload-labs-next/folio-06:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8086}:80"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

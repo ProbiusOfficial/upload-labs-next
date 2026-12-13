@@ -1,0 +1,56 @@
+name: upload-labs-next-15-static-cgi
+services:
+  folio-15-php:
+    build:
+      context: ../../..
+      dockerfile: levels/15-static-cgi/docker/Dockerfile.php
+    image: upload-labs-next/folio-15-php:1
+    environment:
+      LAB_VAR: /var/www/html/var
+    volumes:
+      - static:/srv/folio/static
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  folio-15-web:
+    build:
+      context: ../../..
+      dockerfile: levels/15-static-cgi/docker/Dockerfile
+    image: upload-labs-next/folio-15-web:1
+    depends_on:
+      - folio-15-php
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8095}:80"
+    volumes:
+      - static:/srv/folio/static
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  folio-15-fixed:
+    build:
+      context: ../../..
+      dockerfile: levels/15-static-cgi/docker/Dockerfile.fixed
+    image: upload-labs-next/folio-15-fixed:1
+    depends_on:
+      - folio-15-php
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_FIXED_PORT:-18095}:80"
+    volumes:
+      - static:/srv/folio/static
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  static:

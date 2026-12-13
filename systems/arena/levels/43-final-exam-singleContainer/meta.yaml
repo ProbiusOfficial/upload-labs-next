@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/43-final-exam-singleContainer"
+title: "43 综合考核（单容器）"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Python 3.13"
+  - "Ghostscript 10.05"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/arena-43-single:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18043
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/arena"
+  dockerfile: "levels/43-final-exam-singleContainer/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/arena/levels/43-final-exam-singleContainer"
+  sha256: null
+notes: "原关 systems/arena/levels/43-final-exam 的单容器变体。原关四组件（文件分享/仓库入库/转换队列/容器健康）本就是同一 arena.py 进程内的逻辑分区，compose 仅一个服务；本变体独立打包镜像 arena-43-single:1、端口 18043、独立数据卷与服务名，业务逻辑与原关一致。平台使用本变体。"

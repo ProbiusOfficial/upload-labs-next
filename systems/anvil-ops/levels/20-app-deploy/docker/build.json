@@ -1,0 +1,5 @@
+{
+  "context": "systems/anvil-ops",
+  "dockerfile": "levels/20-app-deploy/docker/Dockerfile",
+  "image": "upload-labs-next/anvil-20:1"
+}

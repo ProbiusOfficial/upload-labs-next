@@ -1,0 +1,86 @@
+name: upload-labs-next-37-outbound-share
+services:
+  prism-print:
+    build:
+      context: ../../..
+      dockerfile: levels/37-outbound-share/docker/Dockerfile
+    image: upload-labs-next/prism-37:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      HOST_TYPE: print
+      GS_MODE: legacy
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18737}:8080"
+    volumes:
+      - prism-print-data:/data/prism
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+  prism-mail:
+    image: upload-labs-next/prism-37:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      HOST_TYPE: mail
+      GS_MODE: legacy
+    ports:
+      - "127.0.0.1:${LAB_MAIL_PORT:-18738}:8080"
+    volumes:
+      - prism-mail-data:/data/prism
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+  prism-wiki:
+    image: upload-labs-next/prism-37:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      HOST_TYPE: wiki
+      GS_MODE: legacy
+    ports:
+      - "127.0.0.1:${LAB_WIKI_PORT:-18739}:8080"
+    volumes:
+      - prism-wiki-data:/data/prism
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+  prism-lab:
+    image: upload-labs-next/prism-37:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      HOST_TYPE: gradio
+      GS_MODE: legacy
+    ports:
+      - "127.0.0.1:${LAB_LAB_PORT:-18740}:8080"
+    volumes:
+      - prism-lab-data:/data/prism
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+  prism-print-safe:
+    image: upload-labs-next/prism-37:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      HOST_TYPE: print
+      GS_MODE: hardened
+    ports:
+      - "127.0.0.1:${LAB_SAFE_PORT:-18741}:8080"
+    volumes:
+      - prism-print-safe-data:/data/prism
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  prism-print-data:
+  prism-mail-data:
+  prism-wiki-data:
+  prism-lab-data:
+  prism-print-safe-data:

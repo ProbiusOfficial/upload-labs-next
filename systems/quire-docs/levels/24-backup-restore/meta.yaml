@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/24-backup-restore"
+title: "24 备份恢复"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Python 3.12"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/quire-24:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18324
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/quire-docs/levels/24-backup-restore"
+  dockerfile: "docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/quire-docs/levels/24-backup-restore"
+  sha256: "ea4000ec6f8e4d8b0c5695f3ce40fd0d88c431562a28de3bde61235af62d8935"
+notes: null

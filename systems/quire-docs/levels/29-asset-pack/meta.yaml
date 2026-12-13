@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/29-asset-pack"
+title: "29 素材打包"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Python 3.12"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/quire-29:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18329
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/quire-docs/levels/29-asset-pack"
+  dockerfile: "docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/quire-docs/levels/29-asset-pack"
+  sha256: "408694b138b550c8dbba88ec2124c60db5744687fde417f67c51fef2327424f9"
+notes: "flag 注入 /flag（444）；判定接口 GET /api/check：存在 status=failed、written_size>=64MB 且展开/压缩比>=100 的作业时返回 /flag 内容，否则 403。解包循环内置 96MB 软配额，平台未挂 tmpfs 时同样触发失败；资源耗尽仍按原标准量化断言，平台走 flag 提交。"

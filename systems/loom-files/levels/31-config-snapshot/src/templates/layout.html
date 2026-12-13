@@ -1,0 +1,38 @@
+{{define "layout"}}<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{.Title}} · Loom Files</title>
+<link rel="stylesheet" href="/_loom/loom.css">
+</head>
+<body>
+<div class="frame">
+<aside class="sidebar">
+  <div class="brand"><span class="logo-mark">LF</span><span>Loom Files</span></div>
+  <nav class="side-actions">
+    <a {{if eq .Active "workspace"}}class="active"{{end}} href="/workspace"><span class="material-icons" data-icon="▦"></span><span>我的文件</span></a>
+    <a {{if eq .Active "incoming"}}class="active"{{end}} href="/incoming"><span class="material-icons" data-icon="⌂"></span><span>快照收件箱</span></a>
+    <a {{if eq .Active "operations"}}class="active"{{end}} href="/operations"><span class="material-icons" data-icon="⚙"></span><span>集成检查</span></a>
+  </nav>
+  <div class="usage">
+    <small>312 MB / 1.0 GB 已使用</small>
+    <div class="bar"><i style="width:31%"></i></div>
+  </div>
+  <div class="credit">团队文件协作 · v2.1</div>
+</aside>
+<main>
+<header>
+  <span class="material-icons" data-icon="▦"></span>
+  <h1>{{.Title}}</h1>
+  <a class="btn secondary" href="/api/snapshot">下载快照</a>
+</header>
+<section class="content">
+  <div class="crumbs"><span class="material-icons" data-icon="⌂"></span>{{range $i, $c := .Crumbs}}{{if gt $i 0}}<span class="material-icons" data-icon="›"></span>{{end}}<a href="{{$c.URL}}">{{$c.Name}}</a>{{end}}</div>
+  <div id="notice" class="notice">{{.Notice}}</div>
+  {{template "content" .}}
+</section>
+</main>
+</div>
+</body>
+</html>{{end}}

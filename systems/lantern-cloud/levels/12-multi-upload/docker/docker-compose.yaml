@@ -1,0 +1,37 @@
+name: upload-labs-next-12-multi-upload
+services:
+  lantern-12-app:
+    build:
+      context: ../../..
+      dockerfile: levels/12-multi-upload/docker/Dockerfile
+    image: upload-labs-next/lantern-12:1
+    environment:
+      EDGE_PUBLIC_URL: "http://127.0.0.1:${LAB_EDGE_PORT:-9112}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8112}:8080"
+    volumes:
+      - sites:/srv/sites
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-12-edge:
+    build:
+      context: ../../..
+      dockerfile: edge/Dockerfile
+    image: upload-labs-next/lantern-edge:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_EDGE_PORT:-9112}:80"
+    volumes:
+      - sites:/var/www/html
+    mem_limit: 192m
+    cpus: 0.4
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  sites:

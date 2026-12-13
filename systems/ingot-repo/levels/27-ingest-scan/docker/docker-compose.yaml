@@ -1,0 +1,20 @@
+name: upload-labs-next-27-ingest-scan
+services:
+  ingot-27:
+    build:
+      context: ../../..
+      dockerfile: levels/27-ingest-scan/docker/Dockerfile
+    image: upload-labs-next/ingot-27:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18427}:8080"
+    volumes:
+      - ingot27-data:/data/ingot
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  ingot27-data:

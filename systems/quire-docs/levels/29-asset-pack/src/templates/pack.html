@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}素材打包 · Quire Docs{% endblock %}
+{% block breadcrumb %}素材打包{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>上传素材包</h3>
+  <p style="color:var(--text-secondary);margin-top:0">把素材打成 .tar.gz 上传，系统在隔离作业区解包、统计体积，再重新打包供你下载。上传上限 10 MB。</p>
+  <form id="pack-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <label class="qd-label">素材包</label>
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="archive" accept=".tar.gz,.tgz" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">🗜️</div>
+        <div>点击选择或拖拽 .tar.gz 文件到此处</div>
+        <div class="qd-help">仅支持 .tar.gz / .tgz，最大 10 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="submit-btn">开始打包</button>
+  </form>
+  <div id="result" style="margin-top:20px"></div>
+</div>
+<script>
+(function(){
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('pack-form');
+  const result = document.getElementById('result');
+  const btn = document.getElementById('submit-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在处理，请稍候…</div>';
+    try {
+      const data = await qd.api('/api/pack', {method:'POST', body:new FormData(form)});
+      if(data.status === 'done'){
+        result.innerHTML = '<div class="qd-alert success">打包完成，展开 ' + qd.fmtBytes(data.written_size) + '，共 ' + data.file_count + ' 个文件。<a href="' + data.pack_url + '">下载打包结果</a></div>';
+      } else {
+        result.innerHTML = '<div class="qd-alert error">作业失败：' + (data.error || '未知错误') + '</div>';
+      }
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + err.message + '</div>';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,56 @@
+id: "jeopardy/upload-labs-next/19-link-import-singleContainer"
+title: "19 链接导入（单容器）"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "PHP 8.3"
+  - "Apache 2.4"
+  - "nginx 1.22"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/folio-19-single:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18019
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/folio-cms"
+  dockerfile: "levels/19-link-import-singleContainer/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/folio-cms/levels/19-link-import-singleContainer"
+  sha256: null
+notes: "原多服务关 systems/folio-cms/levels/19-link-import 的单容器变体：Apache 业务 + nginx 图库同容器，nginx 8000 统一入口，/partner/ 为图库预览。平台使用本变体。"

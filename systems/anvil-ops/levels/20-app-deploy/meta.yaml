@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/20-app-deploy"
+title: "20 应用部署"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Java 17"
+  - "Tomcat 9"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/anvil-20:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18220
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/anvil-ops"
+  dockerfile: "levels/20-app-deploy/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/anvil-ops/levels/20-app-deploy"
+  sha256: "8601a3d3af40e767bf46e742e5da6ef24c791532ebf8b2a680d38ef3b75b87be"
+notes: null

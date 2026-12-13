@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}知识库 · Quire Docs{% endblock %}
+{% block breadcrumb %}知识库{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>知识库</h3>
+  <ul class="qd-list">
+    {% for c in collections %}
+    <li>
+      <span class="meta">
+        <div class="name">{{ c.name }}</div>
+        <div class="sub">{{ c.description }}</div>
+      </span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

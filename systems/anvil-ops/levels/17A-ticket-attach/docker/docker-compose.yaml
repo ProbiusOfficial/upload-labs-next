@@ -1,0 +1,17 @@
+name: upload-labs-next-17a-ticket-attach
+services:
+  anvil-17a:
+    build:
+      context: ../../..
+      dockerfile: levels/17A-ticket-attach/docker/Dockerfile
+    image: upload-labs-next/anvil-17a:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      JAVA_OPTS: "-Xms64m -Xmx320m -XX:+UseSerialGC"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18217}:8080"
+    mem_limit: 768m
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true

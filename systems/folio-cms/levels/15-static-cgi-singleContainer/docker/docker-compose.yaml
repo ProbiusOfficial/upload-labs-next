@@ -1,0 +1,17 @@
+name: upload-labs-next-15-static-cgi-singlecontainer
+services:
+  folio-15-single:
+    build:
+      context: ../../..
+      dockerfile: levels/15-static-cgi-singleContainer/docker/Dockerfile
+    image: upload-labs-next/folio-15-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_VAR: /var/www/html/var
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18015}:80"
+    mem_limit: 512m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

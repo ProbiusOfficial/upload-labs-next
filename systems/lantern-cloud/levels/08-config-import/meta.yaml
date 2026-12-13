@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/08-config-import"
+title: "08 配置导入"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Node.js 22"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/lantern-08:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8108
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/lantern-cloud"
+  dockerfile: "levels/08-config-import/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/lantern-cloud/levels/08-config-import"
+  sha256: "4dec11ea8cb1fcf52264bf628b4aabfcde09b54f484ea4dc396a17c9fe548b9f"
+notes: null

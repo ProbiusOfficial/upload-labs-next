@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/19-link-import"
+title: "19 链接导入"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "PHP 8.3"
+  - "Apache 2.4"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/folio-19:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8119
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/folio-cms"
+  dockerfile: "levels/19-link-import/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/folio-cms/levels/19-link-import"
+  sha256: "a74ef72f5a244206943bf222f5f16c59f6f88baafe33e78b507eddf0a3ba0ef3"
+notes: "原多服务关；singleContainer 变体见同级目录。"

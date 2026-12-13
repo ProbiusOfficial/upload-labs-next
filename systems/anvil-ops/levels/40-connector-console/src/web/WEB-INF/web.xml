@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+  <display-name>Anvil Ops 连接器管理台</display-name>
+
+  <filter>
+    <filter-name>encoding</filter-name>
+    <filter-class>conn.EncodingFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>encoding</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <listener><listener-class>conn.Boot</listener-class></listener>
+  <listener><listener-class>conn.CountingListener</listener-class></listener>
+
+  <servlet><servlet-name>console</servlet-name><servlet-class>conn.ConsoleServlet</servlet-class></servlet>
+  <servlet><servlet-name>login</servlet-name><servlet-class>conn.LoginServlet</servlet-class></servlet>
+  <servlet><servlet-name>logout</servlet-name><servlet-class>conn.LogoutServlet</servlet-class></servlet>
+  <servlet><servlet-name>deploy</servlet-name><servlet-class>conn.DeployServlet</servlet-class></servlet>
+  <servlet><servlet-name>connector</servlet-name><servlet-class>conn.ConnectorServlet</servlet-class></servlet>
+  <servlet><servlet-name>filters</servlet-name><servlet-class>conn.FiltersServlet</servlet-class></servlet>
+  <servlet><servlet-name>cleanup</servlet-name><servlet-class>conn.CleanupServlet</servlet-class></servlet>
+  <servlet><servlet-name>status</servlet-name><servlet-class>conn.StatusServlet</servlet-class></servlet>
+  <servlet><servlet-name>help</servlet-name><servlet-class>conn.HelpServlet</servlet-class></servlet>
+  <servlet><servlet-name>health</servlet-name><servlet-class>conn.HealthServlet</servlet-class></servlet>
+
+  <servlet-mapping><servlet-name>console</servlet-name><url-pattern>/manager/html</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>login</servlet-name><url-pattern>/manager/html/login</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>logout</servlet-name><url-pattern>/manager/html/logout</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>deploy</servlet-name><url-pattern>/manager/html/deploy</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>connector</servlet-name><url-pattern>/manager/html/connector</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>filters</servlet-name><url-pattern>/manager/html/filters</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>cleanup</servlet-name><url-pattern>/manager/html/cleanup</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>status</servlet-name><url-pattern>/manager/html/status</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>help</servlet-name><url-pattern>/manager/html/help</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>health</servlet-name><url-pattern>/healthz</url-pattern></servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+    <cookie-config>
+      <http-only>true</http-only>
+    </cookie-config>
+  </session-config>
+</web-app>

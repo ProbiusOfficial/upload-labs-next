@@ -1,0 +1,28 @@
+{{define "content"}}
+<div class="grid">
+  <section class="card">
+    <h2>运行集成检查</h2>
+    <div class="pad">
+      <div class="field"><label for="packages">参与检查的 Go 包</label><input id="packages" value="{{.Package}}"></div>
+      <button class="btn" type="button" onclick="runCheck()">运行检查</button>
+      <p class="muted">检查会读取当前工作区配置，并返回服务自测输出。</p>
+    </div>
+  </section>
+  <section class="card">
+    <h2>检查输出</h2>
+    <div class="pad"><pre id="checkOutput" class="code">{{.CheckState}}</pre></div>
+  </section>
+</div>
+<script>
+async function runCheck() {
+  const pkg = document.getElementById('packages').value || 'fmt';
+  const output = document.getElementById('checkOutput');
+  output.textContent = '正在运行…';
+  const response = await fetch('/api/check?pkg=' + encodeURIComponent(pkg));
+  const text = await response.text();
+  if (response.ok) { output.textContent = text; return; }
+  try { output.textContent = JSON.parse(text).message; }
+  catch (err) { output.textContent = text || '检查运行失败'; }
+}
+</script>
+{{end}}

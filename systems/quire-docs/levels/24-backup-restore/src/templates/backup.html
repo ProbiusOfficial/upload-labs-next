@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}备份恢复 · Quire Docs{% endblock %}
+{% block breadcrumb %}备份恢复{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>创建备份</h3>
+  <p style="color:var(--text-secondary);margin-top:0">将当前文档打包为 .tar 备份文件，可下载保存。</p>
+  <button class="qd-btn" id="backup-btn">立即备份</button>
+  <div id="backup-result" style="margin-top:16px"></div>
+</div>
+<div class="qd-card">
+  <h3>恢复备份</h3>
+  <p style="color:var(--text-secondary);margin-top:0">上传 .tar 备份文件，将文档恢复到知识库。</p>
+  <form id="restore-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="backup" accept=".tar" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">📦</div>
+        <div>点击选择或拖拽 .tar 备份文件</div>
+        <div class="qd-help">支持 .tar 格式，最大 100 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="restore-btn">开始恢复</button>
+  </form>
+  <div id="restore-result" style="margin-top:16px"></div>
+</div>
+<script>
+(function(){
+  const backupBtn = document.getElementById('backup-btn');
+  const backupResult = document.getElementById('backup-result');
+  backupBtn.addEventListener('click', async () => {
+    backupBtn.disabled = true;
+    backupResult.innerHTML = '<div class="qd-alert info">正在创建备份…</div>';
+    try {
+      const data = await qd.api('/api/backup', { method:'POST' });
+      backupResult.innerHTML = '<div class="qd-alert success">备份创建成功：' + data.name + '（' + qd.fmtBytes(data.size) + '）</div>';
+      qd.toast('备份成功', 'success');
+      setTimeout(() => location.reload(), 1000);
+    } catch(err) {
+      backupResult.innerHTML = '<div class="qd-alert error">' + (err.data && err.data.error ? err.data.error : err.message) + '</div>';
+      qd.toast('备份失败', 'error');
+    } finally {
+      backupBtn.disabled = false;
+    }
+  });
+
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('restore-form');
+  const result = document.getElementById('restore-result');
+  const btn = document.getElementById('restore-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在恢复，请稍候…</div>';
+    try {
+      const fd = new FormData(form);
+      const data = await qd.api('/api/restore', { method:'POST', body: fd });
+      let html = '<div class="qd-alert success">恢复完成：成功 ' + data.restored.length + ' 个，失败 ' + data.errors.length + ' 个。</div>';
+      if(data.restored.length){
+        html += '<h4 style="margin:16px 0 8px">已恢复</h4><ul class="qd-list">';
+        data.restored.forEach(i => { html += '<li><span class="meta"><div class="name">' + i.name + '</div><div class="sub">' + qd.fmtBytes(i.size) + '</div></span></li>'; });
+        html += '</ul>';
+      }
+      if(data.errors.length){
+        html += '<h4 style="margin:16px 0 8px">失败</h4><ul class="qd-list">';
+        data.errors.forEach(i => { html += '<li><span class="meta"><div class="name">' + i.name + '</div><div class="sub">' + i.error + '</div></span></li>'; });
+        html += '</ul>';
+      }
+      result.innerHTML = html;
+      qd.toast('恢复完成', 'success');
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + (err.data && err.data.error ? err.data.error : err.message) + '</div>';
+      qd.toast('恢复失败', 'error');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

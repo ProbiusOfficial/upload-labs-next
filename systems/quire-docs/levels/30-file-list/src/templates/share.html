@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}上传分享 · Quire Docs{% endblock %}
+{% block breadcrumb %}上传分享{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>上传文件分享</h3>
+  <p style="color:var(--text-secondary);margin-top:0">把文件打成 .tar 归档上传，系统解包后生成一个共享列表页，谁拿到链接都能查看和下载里面的文件。最大 50 MB。</p>
+  <form id="share-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <label class="qd-label">分享者署名</label>
+      <input class="qd-input" type="text" name="uploader" placeholder="匿名" maxlength="32">
+    </div>
+    <div class="qd-field">
+      <label class="qd-label">tar 归档</label>
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="archive" accept=".tar" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">📦</div>
+        <div>点击选择或拖拽 .tar 文件到此处</div>
+        <div class="qd-help">仅支持 .tar，最大 50 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="submit-btn">创建分享</button>
+  </form>
+  <div id="result" style="margin-top:20px"></div>
+</div>
+<script>
+(function(){
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('share-form');
+  const result = document.getElementById('result');
+  const btn = document.getElementById('submit-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在解包，请稍候…</div>';
+    try {
+      const data = await qd.api('/api/share', {method:'POST', body:new FormData(form)});
+      result.innerHTML = '<div class="qd-alert success">分享已创建。<a href="' + data.view_url + '">查看共享列表</a></div>';
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + err.message + '</div>';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

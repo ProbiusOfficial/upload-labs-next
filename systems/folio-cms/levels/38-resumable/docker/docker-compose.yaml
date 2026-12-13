@@ -1,0 +1,17 @@
+name: upload-labs-next-38-resumable
+services:
+  folio-38:
+    build:
+      context: ../../..
+      dockerfile: levels/38-resumable/docker/Dockerfile
+    image: upload-labs-next/folio-38:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_VAR: /var/www/html/var
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8138}:80"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

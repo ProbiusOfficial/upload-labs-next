@@ -1,0 +1,16 @@
+name: upload-labs-next-37-outbound-share-singlecontainer
+services:
+  prism-37-single:
+    build:
+      context: ../../..
+      dockerfile: levels/37-outbound-share-singleContainer/docker/Dockerfile
+    image: upload-labs-next/prism-37-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18037}:8080"
+    mem_limit: 1g
+    cpus: 1.5
+    security_opt:
+      - no-new-privileges:true

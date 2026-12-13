@@ -1,0 +1,17 @@
+name: upload-labs-next-08-config-import
+services:
+  lantern-08:
+    build:
+      context: ../../..
+      dockerfile: levels/08-config-import/docker/Dockerfile
+    image: upload-labs-next/lantern-08:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      ADMIN_TOKEN: "${ADMIN_TOKEN:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8108}:8080"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

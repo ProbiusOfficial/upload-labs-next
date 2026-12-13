@@ -1,0 +1,5 @@
+{
+  "context": "systems/anvil-ops",
+  "dockerfile": "levels/18-batch-import/docker/Dockerfile",
+  "image": "upload-labs-next/anvil-18:1"
+}

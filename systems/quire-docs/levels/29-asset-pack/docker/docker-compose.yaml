@@ -1,0 +1,31 @@
+name: upload-labs-next-29-asset-pack
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: upload-labs-next/quire-29:1
+    container_name: quire-29
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18329}:8000"
+    environment:
+      - QUIRE_DATA_DIR=/data
+      - FLAG_FILE=/flag
+      - LAB_FLAG=${LAB_FLAG:-}
+      - PALA_FLAG=${PALA_FLAG:-}
+    volumes:
+      - quire-29-data:/data
+    tmpfs:
+      - /extract:size=96m
+    mem_limit: 512m
+    cpus: 0.5
+    restart: unless-stopped
+    networks:
+      - quire-29-net
+
+volumes:
+  quire-29-data:
+
+networks:
+  quire-29-net:
+    driver: bridge

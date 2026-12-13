@@ -1,0 +1,17 @@
+name: upload-labs-next-12-multi-upload-singlecontainer
+services:
+  lantern-12-single:
+    build:
+      context: ../../..
+      dockerfile: levels/12-multi-upload-singleContainer/docker/Dockerfile
+    image: upload-labs-next/lantern-12-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      EDGE_PUBLIC_URL: "/"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18012}:8080"
+    mem_limit: 512m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

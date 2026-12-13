@@ -1,0 +1,18 @@
+{{define "content"}}
+<div class="grid">
+  <section class="card">
+    <h2>空间内容</h2>
+    <table class="table">
+      <thead><tr><th>名称</th><th>大小</th><th>修改时间</th><th>类型</th></tr></thead>
+      <tbody>{{range .Rows}}<tr><td class="name"><span class="material-icons" data-icon="{{if .Dir}}▦{{else}}≡{{end}}"></span>{{.Name}}</td><td>{{.Size}} B</td><td>{{.Modified}}</td><td><span class="pill {{if .Dir}}ok{{else}}warn{{end}}">{{if .Dir}}目录{{else}}文件{{end}}</span></td></tr>{{else}}<tr><td colspan="4" class="muted">暂无文件</td></tr>{{end}}</tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>当前操作</h2>
+    <div class="pad">
+      <p>将配置文件、项目说明或快照包放入收件箱后，可以恢复到指定目录。恢复完成后，在“集成检查”页确认服务读取到最新内容。</p>
+      <p><a class="btn" href="/incoming">进入收件箱</a> <a class="btn secondary" href="/operations">运行检查</a></p>
+    </div>
+  </section>
+</div>
+{{end}}

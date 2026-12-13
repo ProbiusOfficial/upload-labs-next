@@ -1,0 +1,36 @@
+name: upload-labs-next-35-filter-template
+services:
+  darkroom-35:
+    build:
+      context: ../../..
+      dockerfile: levels/35-filter-template/docker/Dockerfile
+    image: upload-labs-next/darkroom-35:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_POLICY: open
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18635}:8080"
+    volumes:
+      - darkroom35-data:/data/darkroom
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+  darkroom-35-tight:
+    image: upload-labs-next/darkroom-35:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_POLICY: tight
+    ports:
+      - "127.0.0.1:${LAB_TIGHT_PORT:-18636}:8080"
+    volumes:
+      - darkroom35tight-data:/data/darkroom
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  darkroom35-data:
+  darkroom35tight-data:

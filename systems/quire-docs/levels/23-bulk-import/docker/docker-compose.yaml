@@ -1,0 +1,29 @@
+name: upload-labs-next-23-bulk-import
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: upload-labs-next/quire-23:1
+    container_name: quire-23
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18323}:8000"
+    environment:
+      - QUIRY_DATA_DIR=/data
+      - FLAG_FILE=/flag
+      - LAB_FLAG=${LAB_FLAG:-}
+      - PALA_FLAG=${PALA_FLAG:-}
+    volumes:
+      - quire-23-data:/data
+    mem_limit: 512m
+    cpus: 0.5
+    restart: unless-stopped
+    networks:
+      - quire-23-net
+
+volumes:
+  quire-23-data:
+
+networks:
+  quire-23-net:
+    driver: bridge

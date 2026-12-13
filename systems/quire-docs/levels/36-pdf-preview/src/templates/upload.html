@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}PDF 预览 · Quire Docs{% endblock %}
+{% block breadcrumb %}PDF 预览{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>上传 PDF 文档</h3>
+  <p style="color:var(--text-secondary);margin-top:0">上传 PDF 文档，系统排队调用渲染引擎把每一页转成预览图，完成后可以在作业详情里逐页查看。渲染引擎：GPL Ghostscript {{ engine }}。</p>
+  <form id="upload-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <label class="qd-label">PDF 文档</label>
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="document" accept=".pdf" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">📄</div>
+        <div>点击选择或拖拽 PDF 文件到此处</div>
+        <div class="qd-help">仅支持 .pdf，最大 50 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="submit-btn">生成预览</button>
+  </form>
+  <div id="result" style="margin-top:20px"></div>
+</div>
+<script>
+(function(){
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('upload-form');
+  const result = document.getElementById('result');
+  const btn = document.getElementById('submit-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在渲染，请稍候…</div>';
+    try {
+      const data = await qd.api('/api/preview', {method:'POST', body:new FormData(form)});
+      if(data.status === 'done'){
+        result.innerHTML = '<div class="qd-alert success">渲染完成，共 ' + data.pages + ' 页。<a href="/jobs/' + data.job_id + '">查看预览</a></div>';
+      } else {
+        result.innerHTML = '<div class="qd-alert error">作业失败：' + (data.error || '未知错误') + '</div>';
+      }
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + err.message + '</div>';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

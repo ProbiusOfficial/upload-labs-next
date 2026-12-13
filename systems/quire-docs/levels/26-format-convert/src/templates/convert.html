@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}格式转换 · Quire Docs{% endblock %}
+{% block breadcrumb %}格式转换{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>上传文档转换包</h3>
+  <p style="color:var(--text-secondary);margin-top:0">上传文档转换包，系统会先做完整性校验，再由转换引擎识别格式并解包，之后可以在作业详情里预览每个文件的内容。仅支持 ZIP 转换包，最大 50 MB。</p>
+  <form id="convert-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <label class="qd-label">转换包</label>
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="archive" accept=".zip,.tar" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">📦</div>
+        <div>点击选择或拖拽转换包到此处</div>
+        <div class="qd-help">仅支持 ZIP，最大 50 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="submit-btn">开始解包</button>
+  </form>
+  <div id="result" style="margin-top:20px"></div>
+</div>
+<script>
+(function(){
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('convert-form');
+  const result = document.getElementById('result');
+  const btn = document.getElementById('submit-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在解包，请稍候…</div>';
+    try {
+      const data = await qd.api('/api/extract', {method:'POST', body:new FormData(form)});
+      result.innerHTML = '<div class="qd-alert success">解包完成，共 ' + data.files.length + ' 个文件。<a href="/jobs/' + data.job_id + '">查看作业详情</a></div>';
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + err.message + '</div>';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

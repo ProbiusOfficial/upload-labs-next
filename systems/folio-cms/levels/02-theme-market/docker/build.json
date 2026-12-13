@@ -1,0 +1,5 @@
+{
+  "context": "systems/folio-cms",
+  "dockerfile": "levels/02-theme-market/docker/Dockerfile",
+  "image": "upload-labs-next/folio-02:1"
+}

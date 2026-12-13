@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Quire Docs{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>最近文档</h3>
+  {% if documents %}
+  <table class="qd-table">
+    <thead><tr><th>标题</th><th>知识库</th><th>大小</th><th>来源</th><th>更新时间</th></tr></thead>
+    <tbody>
+      {% for d in documents %}
+      <tr>
+        <td><a href="{{ url_for('document_page', doc_id=d.id) }}">{{ d.title }}</a></td>
+        <td>{{ d.collection_name }}</td>
+        <td class="mono">{{ d.size }} B</td>
+        <td><span class="qd-badge gray">{{ d.source }}</span></td>
+        <td class="mono">{{ d.created_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="qd-empty">
+    <div class="icon">📄</div>
+    <div>暂无文档</div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

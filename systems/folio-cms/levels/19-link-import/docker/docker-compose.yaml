@@ -1,0 +1,29 @@
+name: upload-labs-next-19-link-import
+services:
+  folio-19-app:
+    build:
+      context: ../../..
+      dockerfile: levels/19-link-import/docker/Dockerfile
+    image: upload-labs-next/folio-19:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_VAR: /var/www/html/var
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8119}:80"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  folio-19-partner:
+    build:
+      context: ../../..
+      dockerfile: levels/19-link-import/docker/partner/Dockerfile
+    image: upload-labs-next/folio-19-partner:1
+    ports:
+      - "127.0.0.1:${LAB_PARTNER_PORT:-18119}:8080"
+    mem_limit: 64m
+    cpus: 0.25
+    security_opt:
+      - no-new-privileges:true

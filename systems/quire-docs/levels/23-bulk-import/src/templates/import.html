@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}批量导入 · Quire Docs{% endblock %}
+{% block breadcrumb %}批量导入{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>批量导入文档</h3>
+  <p style="color:var(--text-secondary);margin-top:0">将本地 ZIP 归档中的 Markdown / 文本文件批量导入到指定知识库。单个文件不超过 50 MB。</p>
+  <form id="import-form" enctype="multipart/form-data">
+    <div class="qd-field">
+      <label class="qd-label">目标知识库</label>
+      <select class="qd-select" name="collection_id" required>
+        <option value="">请选择</option>
+        {% for c in collections %}
+        <option value="{{ c.id }}">{{ c.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="qd-field">
+      <label class="qd-label">ZIP 归档</label>
+      <div class="qd-upload-area" id="drop-area">
+        <input type="file" name="archive" accept=".zip" required style="display:none" id="file-input">
+        <div style="font-size:24px;margin-bottom:8px">📦</div>
+        <div>点击选择或拖拽 ZIP 文件到此处</div>
+        <div class="qd-help">支持 .zip 格式，最大 50 MB</div>
+      </div>
+    </div>
+    <button type="submit" class="qd-btn" id="submit-btn">开始导入</button>
+  </form>
+  <div id="result" style="margin-top:20px"></div>
+</div>
+<script>
+(function(){
+  const drop = document.getElementById('drop-area');
+  const input = document.getElementById('file-input');
+  const form = document.getElementById('import-form');
+  const result = document.getElementById('result');
+  const btn = document.getElementById('submit-btn');
+  drop.addEventListener('click', () => input.click());
+  drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.classList.remove('dragover');
+    if(e.dataTransfer.files.length) input.files = e.dataTransfer.files;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    result.innerHTML = '<div class="qd-alert info">正在导入，请稍候…</div>';
+    try {
+      const fd = new FormData(form);
+      const data = await qd.api('/api/import', { method:'POST', body: fd });
+      let html = '<div class="qd-alert success">导入完成：成功 ' + data.imported.length + ' 个，失败 ' + data.errors.length + ' 个。</div>';
+      if(data.imported.length){
+        html += '<h4 style="margin:16px 0 8px">已导入</h4><ul class="qd-list">';
+        data.imported.forEach(i => { html += '<li><span class="meta"><div class="name">' + i.name + '</div><div class="sub">' + qd.fmtBytes(i.size) + '</div></span></li>'; });
+        html += '</ul>';
+      }
+      if(data.errors.length){
+        html += '<h4 style="margin:16px 0 8px">失败</h4><ul class="qd-list">';
+        data.errors.forEach(i => { html += '<li><span class="meta"><div class="name">' + i.name + '</div><div class="sub">' + i.error + '</div></span></li>'; });
+        html += '</ul>';
+      }
+      result.innerHTML = html;
+      qd.toast('导入完成', 'success');
+    } catch(err) {
+      result.innerHTML = '<div class="qd-alert error">' + (err.data && err.data.error ? err.data.error : err.message) + '</div>';
+      qd.toast('导入失败', 'error');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endblock %}

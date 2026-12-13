@@ -1,0 +1,10 @@
+[package]
+name = "ingot-gate"
+version = "2.1.0"
+edition = "2021"
+
+[dependencies]
+tar-gate = { package = "tar", version = "=0.4.45" }
+
+[profile.release]
+strip = true

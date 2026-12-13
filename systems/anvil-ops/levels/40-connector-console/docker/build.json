@@ -1,0 +1,5 @@
+{
+  "context": "systems/anvil-ops",
+  "dockerfile": "levels/40-connector-console/docker/Dockerfile",
+  "image": "upload-labs-next/anvil-40:1"
+}

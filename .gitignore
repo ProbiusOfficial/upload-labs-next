@@ -1,0 +1,9 @@
+.ktesis/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+docs/palaestra-publish.md

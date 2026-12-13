@@ -1,0 +1,56 @@
+id: "jeopardy/upload-labs-next/43-final-exam"
+title: "43 综合考核"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "PHP 8.3"
+  - "Apache 2.4"
+  - "Python 3.12"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/arena-43:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18943
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/arena"
+  dockerfile: "levels/43-final-exam/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/arena/levels/43-final-exam"
+  sha256: "b5fa3ebc1e196e8330b104764fc2f117a94690befb59a8c40f8079d7b2eda30b"
+notes: "原多组件关；形态待用户确认，未创建 singleContainer 变体。"

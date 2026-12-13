@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog app="ledger-prod" version="2026.11">
+  <class name="Product" storage="ledger_products">
+    <field name="sku" type="String" required="true"/>
+    <field name="title" type="String" required="true"/>
+    <field name="price" type="Number"/>
+    <field name="cover" type="File"/>
+  </class>
+  <class name="Order" storage="ledger_orders">
+    <field name="number" type="String" required="true"/>
+    <field name="total" type="Number"/>
+    <field name="paid" type="Boolean"/>
+  </class>
+  <file-rules>
+    <allow extension="jpg" max-size="5242880"/>
+    <allow extension="png" max-size="5242880"/>
+    <allow extension="pdf" max-size="10485760"/>
+  </file-rules>
+</catalog>

@@ -1,0 +1,20 @@
+name: upload-labs-next-42-cron-jobs
+services:
+  nightshift-42:
+    build:
+      context: ../../..
+      dockerfile: levels/42-cron-jobs/docker/Dockerfile
+    image: upload-labs-next/nightshift-42:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18842}:8080"
+    volumes:
+      - nightshift42-data:/data/nightshift
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  nightshift42-data:

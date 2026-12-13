@@ -1,0 +1,20 @@
+name: upload-labs-next-28-index-rebuild
+services:
+  ingot-28:
+    build:
+      context: ../../..
+      dockerfile: levels/28-index-rebuild/docker/Dockerfile
+    image: upload-labs-next/ingot-28:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18428}:8080"
+    volumes:
+      - ingot28-data:/data/ingot
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  ingot28-data:

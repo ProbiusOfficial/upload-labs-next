@@ -1,0 +1,5 @@
+{
+  "context": "systems/lantern-cloud",
+  "dockerfile": "levels/10-avatar-upload/docker/Dockerfile",
+  "image": "upload-labs-next/lantern-10:1"
+}

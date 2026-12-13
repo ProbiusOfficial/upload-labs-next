@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Quire Docs{% endblock %}
+{% block content %}
+<div class="qd-card">
+  <h3>文档</h3>
+  {% if documents %}
+  <table class="qd-table">
+    <thead><tr><th>标题</th><th>大小</th><th>更新时间</th></tr></thead>
+    <tbody>
+      {% for d in documents %}
+      <tr><td>{{ d.title }}</td><td class="mono">{{ d.size }} B</td><td class="mono">{{ d.created_at }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="qd-empty"><div class="icon">📄</div><div>暂无文档</div></div>
+  {% endif %}
+</div>
+<div class="qd-card">
+  <h3>备份记录</h3>
+  {% if backups %}
+  <table class="qd-table">
+    <thead><tr><th>名称</th><th>大小</th><th>状态</th><th>创建时间</th><th>操作</th></tr></thead>
+    <tbody>
+      {% for b in backups %}
+      <tr>
+        <td class="mono">{{ b.name }}</td>
+        <td class="mono">{{ b.size }} B</td>
+        <td><span class="qd-badge green">{{ b.status }}</span></td>
+        <td class="mono">{{ b.created_at }}</td>
+        <td><a href="{{ url_for('download_backup', backup_id=b.id) }}">下载</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="qd-empty"><div class="icon">💾</div><div>暂无备份</div></div>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,29 @@
+name: upload-labs-next-30-file-list
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: upload-labs-next/quire-30:1
+    container_name: quire-30
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18330}:8000"
+    environment:
+      - QUIRE_DATA_DIR=/data
+      - FLAG_FILE=/flag
+      - LAB_FLAG=${LAB_FLAG:-}
+      - PALA_FLAG=${PALA_FLAG:-}
+    volumes:
+      - quire-30-data:/data
+    mem_limit: 512m
+    cpus: 0.5
+    restart: unless-stopped
+    networks:
+      - quire-30-net
+
+volumes:
+  quire-30-data:
+
+networks:
+  quire-30-net:
+    driver: bridge

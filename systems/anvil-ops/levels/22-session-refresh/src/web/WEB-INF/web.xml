@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+  <display-name>Anvil Ops 会话与刷新</display-name>
+
+  <filter>
+    <filter-name>encoding</filter-name>
+    <filter-class>appx.EncodingFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>encoding</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <servlet><servlet-name>console</servlet-name><servlet-class>appx.ConsoleServlet</servlet-class></servlet>
+  <servlet><servlet-name>login</servlet-name><servlet-class>appx.LoginServlet</servlet-class></servlet>
+  <servlet><servlet-name>logout</servlet-name><servlet-class>appx.LogoutServlet</servlet-class></servlet>
+  <servlet><servlet-name>session</servlet-name><servlet-class>appx.SessionServlet</servlet-class></servlet>
+  <servlet><servlet-name>policy</servlet-name><servlet-class>appx.PolicyServlet</servlet-class></servlet>
+  <servlet><servlet-name>ext</servlet-name><servlet-class>appx.ExtServlet</servlet-class></servlet>
+  <servlet><servlet-name>reload</servlet-name><servlet-class>appx.ReloadServlet</servlet-class></servlet>
+  <servlet><servlet-name>status</servlet-name><servlet-class>appx.StatusServlet</servlet-class></servlet>
+  <servlet><servlet-name>help</servlet-name><servlet-class>appx.HelpServlet</servlet-class></servlet>
+  <servlet><servlet-name>health</servlet-name><servlet-class>appx.HealthServlet</servlet-class></servlet>
+
+  <servlet-mapping><servlet-name>console</servlet-name><url-pattern>/manager/html</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>login</servlet-name><url-pattern>/manager/html/login</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>logout</servlet-name><url-pattern>/manager/html/logout</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>session</servlet-name><url-pattern>/manager/html/session</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>policy</servlet-name><url-pattern>/manager/html/policy</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>ext</servlet-name><url-pattern>/manager/html/ext</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>reload</servlet-name><url-pattern>/manager/html/reload</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>status</servlet-name><url-pattern>/manager/html/status</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>help</servlet-name><url-pattern>/manager/html/help</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>health</servlet-name><url-pattern>/healthz</url-pattern></servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+    <cookie-config>
+      <http-only>true</http-only>
+    </cookie-config>
+  </session-config>
+</web-app>

@@ -1,0 +1,5 @@
+{
+  "context": "systems/lantern-cloud",
+  "dockerfile": "levels/32-metadata-sync/docker/Dockerfile",
+  "image": "upload-labs-next/lantern-32:1"
+}

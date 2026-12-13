@@ -1,0 +1,64 @@
+name: upload-labs-next-14-cdn-origin
+services:
+  lantern-14-app:
+    build:
+      context: ../../..
+      dockerfile: levels/14-cdn-origin/docker/Dockerfile
+    image: upload-labs-next/lantern-14:1
+    environment:
+      CDN_PUBLIC_URL: "http://127.0.0.1:${LAB_CDN_PORT:-9214}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8114}:8080"
+    volumes:
+      - cache:/srv/cache
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-14-cdn:
+    build:
+      context: ../../..
+      dockerfile: levels/14-cdn-origin/docker/nginx/Dockerfile
+    image: upload-labs-next/lantern-14-cdn:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    depends_on:
+      lantern-14-app:
+        condition: service_healthy
+    volumes:
+      - ./nginx/cdn.conf:/etc/nginx/conf.d/default.conf:ro
+      - cache:/srv/cache:ro
+    ports:
+      - "127.0.0.1:${LAB_CDN_PORT:-9214}:80"
+    mem_limit: 128m
+    cpus: 0.3
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-14-strict:
+    image: upload-labs-next/lantern-14-cdn:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    depends_on:
+      lantern-14-app:
+        condition: service_healthy
+    volumes:
+      - ./nginx/strict.conf:/etc/nginx/conf.d/default.conf:ro
+      - cache:/srv/cache:ro
+    ports:
+      - "127.0.0.1:${LAB_STRICT_PORT:-9314}:80"
+    mem_limit: 128m
+    cpus: 0.3
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  cache:

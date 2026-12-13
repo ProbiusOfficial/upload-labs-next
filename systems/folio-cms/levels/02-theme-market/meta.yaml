@@ -1,0 +1,55 @@
+id: "jeopardy/upload-labs-next/02-theme-market"
+title: "02 主题市场"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "PHP 8.3"
+  - "Apache 2.4"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/folio-02:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8082
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/folio-cms"
+  dockerfile: "levels/02-theme-market/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/folio-cms/levels/02-theme-market"
+  sha256: "ae469e71e98634b0cf64bb188f66fae3291a13df41b39a108f95575374d76989"
+notes: null

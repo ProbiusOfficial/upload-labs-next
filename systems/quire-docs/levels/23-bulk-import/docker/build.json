@@ -1,0 +1,5 @@
+{
+  "context": "systems/quire-docs/levels/23-bulk-import",
+  "dockerfile": "docker/Dockerfile",
+  "image": "upload-labs-next/quire-23:1"
+}

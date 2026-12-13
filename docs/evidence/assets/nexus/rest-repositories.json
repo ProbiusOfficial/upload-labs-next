@@ -1,0 +1,73 @@
+[ {
+  "name" : "maven-releases",
+  "format" : "maven2",
+  "type" : "hosted",
+  "url" : "http://127.0.0.1:18081/repository/maven-releases",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+}, {
+  "name" : "maven-snapshots",
+  "format" : "maven2",
+  "type" : "hosted",
+  "url" : "http://127.0.0.1:18081/repository/maven-snapshots",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+}, {
+  "name" : "maven-central",
+  "format" : "maven2",
+  "type" : "proxy",
+  "url" : "http://127.0.0.1:18081/repository/maven-central",
+  "online" : true,
+  "size" : 0,
+  "attributes" : {
+    "proxy" : {
+      "remoteUrl" : "https://repo1.maven.org/maven2/"
+    }
+  }
+}, {
+  "name" : "maven-public",
+  "format" : "maven2",
+  "type" : "group",
+  "url" : "http://127.0.0.1:18081/repository/maven-public",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+}, {
+  "name" : "nuget-hosted",
+  "format" : "nuget",
+  "type" : "hosted",
+  "url" : "http://127.0.0.1:18081/repository/nuget-hosted",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+}, {
+  "name" : "nuget.org-proxy",
+  "format" : "nuget",
+  "type" : "proxy",
+  "url" : "http://127.0.0.1:18081/repository/nuget.org-proxy",
+  "online" : true,
+  "size" : 0,
+  "attributes" : {
+    "proxy" : {
+      "remoteUrl" : "https://api.nuget.org/v3/index.json"
+    }
+  }
+}, {
+  "name" : "nuget-group",
+  "format" : "nuget",
+  "type" : "group",
+  "url" : "http://127.0.0.1:18081/repository/nuget-group",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+}, {
+  "name" : "lab-raw",
+  "format" : "raw",
+  "type" : "hosted",
+  "url" : "http://127.0.0.1:18081/repository/lab-raw",
+  "online" : true,
+  "size" : 0,
+  "attributes" : { }
+} ]

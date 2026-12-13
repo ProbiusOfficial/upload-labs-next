@@ -1,0 +1,12 @@
+[package]
+name = "ingot-refcheck"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio-tar-ref = { package = "astral-tokio-tar", version = "=0.5.6" }
+tokio = { version = "1", features = ["fs", "io-util", "rt"] }
+tokio-stream = "0.1"
+
+[profile.release]
+strip = true

@@ -1,0 +1,17 @@
+name: upload-labs-next-20-app-deploy
+services:
+  anvil-20:
+    build:
+      context: ../../..
+      dockerfile: levels/20-app-deploy/docker/Dockerfile
+    image: upload-labs-next/anvil-20:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      JAVA_OPTS: "-Xms64m -Xmx320m -XX:+UseSerialGC"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18220}:8080"
+    mem_limit: 768m
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true

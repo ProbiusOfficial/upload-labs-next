@@ -1,0 +1,5 @@
+{
+  "context": "systems/quire-docs/levels/26-format-convert",
+  "dockerfile": "docker/Dockerfile",
+  "image": "upload-labs-next/quire-26:1"
+}

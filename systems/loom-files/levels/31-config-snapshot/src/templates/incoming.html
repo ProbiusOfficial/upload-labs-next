@@ -1,0 +1,56 @@
+{{define "content"}}
+<div class="grid">
+  <section class="card">
+    <h2>保存文件</h2>
+    <div class="pad">
+      <div class="file-drop">
+        <span class="material-icons" data-icon="↑"></span>
+        <div>
+          <label for="snapshotFile">选择业务文件或快照包</label><br>
+          <input id="snapshotFile" type="file">
+        </div>
+      </div>
+      <p><button class="btn" type="button" onclick="saveFile()">保存到收件箱</button></p>
+    </div>
+  </section>
+  <section class="card">
+    <h2>恢复快照</h2>
+    <div class="pad">
+      <div class="field"><label for="target">恢复目标目录</label><input id="target" value="{{.Target}}"></div>
+      <button class="btn" type="button" onclick="restoreArchive()">恢复上传的快照</button>
+      <p class="muted">目标目录相对于收件箱；恢复完成前请勿重复提交。</p>
+    </div>
+  </section>
+</div>
+<section class="card">
+  <h2>收件箱内容</h2>
+  <table class="table">
+    <thead><tr><th>名称</th><th>大小</th><th>修改时间</th><th>类型</th></tr></thead>
+    <tbody>{{range .Rows}}<tr><td class="name"><span class="material-icons" data-icon="{{if .Dir}}▦{{else}}≡{{end}}"></span>{{.Name}}</td><td>{{.Size}} B</td><td>{{.Modified}}</td><td><span class="pill {{if .Dir}}ok{{else}}warn{{end}}">{{if .Dir}}目录{{else}}文件{{end}}</span></td></tr>{{else}}<tr><td colspan="4" class="muted">暂无文件</td></tr>{{end}}</tbody>
+  </table>
+</section>
+<script>
+function notice(text, isError) {
+  const box = document.getElementById('notice');
+  box.textContent = text || '';
+  box.className = isError ? 'notice error' : 'notice';
+}
+async function saveFile() {
+  const input = document.getElementById('snapshotFile');
+  if (!input.files || input.files.length === 0) { notice('请选择要保存的文件', true); return; }
+  const form = new FormData();
+  form.append('file', input.files[0]);
+  const response = await fetch('/api/upload', {method:'POST', body:form});
+  const data = await response.json().catch(function(){return {message:'保存失败'}});
+  notice(data.message, !response.ok);
+  if (response.ok) setTimeout(function(){ location.reload(); }, 650);
+}
+async function restoreArchive() {
+  const target = document.getElementById('target').value || 'restored';
+  const response = await fetch('/api/restore?target=' + encodeURIComponent(target));
+  const data = await response.json().catch(function(){return {message:'恢复失败'}});
+  notice(data.message, !response.ok);
+  if (response.ok) setTimeout(function(){ location.reload(); }, 650);
+}
+</script>
+{{end}}

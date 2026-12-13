@@ -1,0 +1,37 @@
+name: upload-labs-next-11-file-hosting
+services:
+  lantern-11-app:
+    build:
+      context: ../../..
+      dockerfile: levels/11-file-hosting/docker/Dockerfile
+    image: upload-labs-next/lantern-11:1
+    environment:
+      EDGE_PUBLIC_URL: "http://127.0.0.1:${LAB_EDGE_PORT:-9111}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8111}:8080"
+    volumes:
+      - sites:/srv/sites
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-11-edge:
+    build:
+      context: ../../..
+      dockerfile: edge/Dockerfile
+    image: upload-labs-next/lantern-edge:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_EDGE_PORT:-9111}:80"
+    volumes:
+      - sites:/var/www/html
+    mem_limit: 192m
+    cpus: 0.4
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  sites:

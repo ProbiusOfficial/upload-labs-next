@@ -1,0 +1,10 @@
+[package]
+name = "ingot-index"
+version = "1.3.0"
+edition = "2021"
+
+[dependencies]
+tar-indexer = { package = "tar", version = "=0.4.44" }
+
+[profile.release]
+strip = true

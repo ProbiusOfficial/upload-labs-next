@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/12-multi-upload"
+title: "12 批量上传"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Node.js 22"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/lantern-12:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 8112
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/lantern-cloud"
+  dockerfile: "levels/12-multi-upload/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/lantern-cloud/levels/12-multi-upload"
+  sha256: "f6f209937ea6769a4ed02ee2d9d65f36042b83eb736f68e1ccb9c0ecb0a47908"
+notes: "原多服务关；singleContainer 变体待补。"

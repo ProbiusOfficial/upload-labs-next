@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+  <display-name>Anvil Ops 数据交换</display-name>
+
+  <listener><listener-class>xchg.Boot</listener-class></listener>
+
+  <filter>
+    <filter-name>encoding</filter-name>
+    <filter-class>xchg.EncodingFilter</filter-class>
+  </filter>
+  <filter-mapping><filter-name>encoding</filter-name><url-pattern>/*</url-pattern></filter-mapping>
+
+  <servlet><servlet-name>health</servlet-name><servlet-class>xchg.HealthServlet</servlet-class></servlet>
+  <servlet><servlet-name>login</servlet-name><servlet-class>xchg.LoginServlet</servlet-class></servlet>
+  <servlet><servlet-name>logout</servlet-name><servlet-class>xchg.LogoutServlet</servlet-class></servlet>
+  <servlet><servlet-name>console</servlet-name><servlet-class>xchg.ConsoleServlet</servlet-class></servlet>
+  <servlet><servlet-name>partners</servlet-name><servlet-class>xchg.PartnerServlet</servlet-class></servlet>
+  <servlet><servlet-name>inbox</servlet-name><servlet-class>xchg.InboxServlet</servlet-class></servlet>
+  <servlet><servlet-name>jobs</servlet-name><servlet-class>xchg.JobServlet</servlet-class></servlet>
+  <servlet><servlet-name>settings</servlet-name><servlet-class>xchg.SettingsServlet</servlet-class></servlet>
+
+  <servlet-mapping><servlet-name>health</servlet-name><url-pattern>/healthz</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>login</servlet-name><url-pattern>/exchange/login</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>logout</servlet-name><url-pattern>/exchange/logout</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>console</servlet-name><url-pattern>/exchange/console</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>partners</servlet-name><url-pattern>/exchange/partners</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>inbox</servlet-name><url-pattern>/exchange/inbox</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>inbox</servlet-name><url-pattern>/exchange/inbox/upload</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>jobs</servlet-name><url-pattern>/exchange/jobs</url-pattern></servlet-mapping>
+  <servlet-mapping><servlet-name>settings</servlet-name><url-pattern>/exchange/settings</url-pattern></servlet-mapping>
+
+  <welcome-file-list><welcome-file>index.jsp</welcome-file></welcome-file-list>
+  <session-config><session-timeout>30</session-timeout></session-config>
+</web-app>

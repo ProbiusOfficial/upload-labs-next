@@ -1,0 +1,20 @@
+name: upload-labs-next-31-config-snapshot
+services:
+  loom-31:
+    build:
+      context: ../../..
+      dockerfile: levels/31-config-snapshot/docker/Dockerfile
+    image: upload-labs-next/loom-31:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18531}:8080"
+    volumes:
+      - loom31-data:/data/loom
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  loom31-data:

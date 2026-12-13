@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" version="3.1">
+  <display-name>月报汇总</display-name>
+  <servlet>
+    <servlet-name>static</servlet-name>
+    <servlet-class>org.apache.catalina.servlets.DefaultServlet</servlet-class>
+    <load-on-startup>1</load-on-startup>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>static</servlet-name>
+    <url-pattern>*.txt</url-pattern>
+  </servlet-mapping>
+</web-app>

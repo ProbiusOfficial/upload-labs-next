@@ -1,0 +1,16 @@
+name: upload-labs-next-01-media-library
+services:
+  folio-01:
+    build:
+      context: ../../..
+      dockerfile: levels/01-media-library/docker/Dockerfile
+    image: upload-labs-next/folio-01:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8081}:80"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

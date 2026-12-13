@@ -1,0 +1,17 @@
+name: upload-labs-next-13-chunked-upload-singlecontainer
+services:
+  lantern-13-single:
+    build:
+      context: ../../..
+      dockerfile: levels/13-chunked-upload-singleContainer/docker/Dockerfile
+    image: upload-labs-next/lantern-13-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      EDGE_PUBLIC_URL: "/"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18013}:8080"
+    mem_limit: 512m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

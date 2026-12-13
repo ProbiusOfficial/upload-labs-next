@@ -1,0 +1,5 @@
+{
+  "context": "systems/darkroom-studio",
+  "dockerfile": "levels/35-filter-template/docker/Dockerfile",
+  "image": "upload-labs-next/darkroom-35:1"
+}

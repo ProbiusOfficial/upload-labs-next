@@ -1,0 +1,29 @@
+/* Anvil Ops 应用部署台 —— 按 Tomcat Manager 9.0.120 真实页面风格（docs/evidence/tomcat-manager.md） */
+body {
+  margin: 8px;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 13px;
+  color: #000;
+  background: #fff;
+}
+a { color: #000; }
+h1, h2, h3, b { color: #fff; background: #525d76; }
+hr.rule { height: 1px; border: none; background: #8a8a8a; margin: 10px 0; }
+table.grid { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+table.grid td, table.grid th { border: 1px solid #999; padding: 3px 5px; vertical-align: middle; }
+table.grid th { background: #ffdc75; font-weight: bold; text-align: center; }
+td.title { background: #d2a41c; color: #fff; font-family: sans-serif, Tahoma, Arial; font-style: italic; font-weight: bold; }
+td.page-title { text-align: center; font-size: 22px; font-weight: bold; font-family: sans-serif, Tahoma, Arial; background: #fff; color: #000; }
+td.row-left { text-align: left; }
+td.row-center { text-align: center; }
+td.row-right { text-align: right; }
+tr.running td { background: #c3f3c3; }
+tr.stopped td { background: #fff; }
+form.inline { display: inline; margin: 0 1px; }
+input[type="submit"] { font-family: Tahoma, Arial, sans-serif; font-size: 12px; }
+td.small, small { font-size: 11px; }
+.brand { display: flex; align-items: baseline; justify-content: space-between; }
+.brand .mark { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: bold; letter-spacing: 1px; color: #525d76; }
+.brand .sub { font-size: 11px; color: #555; }
+pre.msg { margin: 0; font-family: monospace; }
+tr.note td { background: #fffbe6; }

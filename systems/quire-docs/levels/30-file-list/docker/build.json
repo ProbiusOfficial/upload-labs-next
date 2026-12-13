@@ -1,0 +1,5 @@
+{
+  "context": "systems/quire-docs/levels/30-file-list",
+  "dockerfile": "docker/Dockerfile",
+  "image": "upload-labs-next/quire-30:1"
+}

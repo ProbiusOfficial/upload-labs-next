@@ -1,0 +1,56 @@
+id: "jeopardy/upload-labs-next/09-feedback-singleContainer"
+title: "09 反馈表单（单容器）"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "PHP 8.3"
+  - "Apache 2.4"
+  - "Python 3.12"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/folio-09-single:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18089
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/folio-cms"
+  dockerfile: "levels/09-feedback-singleContainer/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/folio-cms/levels/09-feedback-singleContainer"
+  sha256: null
+notes: "原多服务关 systems/folio-cms/levels/09-feedback 的单容器变体：前置检查与 PHP 业务同容器双进程，对外仅暴露 8000。平台使用本变体。"

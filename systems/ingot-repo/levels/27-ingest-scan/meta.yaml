@@ -1,0 +1,54 @@
+id: "jeopardy/upload-labs-next/27-ingest-scan"
+title: "27 入库扫描"
+mode: "jeopardy"
+category: "Web"
+sourceType: "DynamicContainer"
+specialMode: null
+tags:
+  - "web/file-upload"
+  - "web"
+tagsPending: false
+score: null
+anchor: null
+difficulty: null
+gates:
+  needsCode: null
+  needsDebugger: null
+  chainDepth: null
+  needsDomain: null
+  antiAnalysis: null
+  timeToSolve: null
+stack:
+  - "Rust"
+source:
+  name: "upload-labs-next"
+  url: null
+  license: null
+  retrievedAt: null
+platform:
+  bankId: null
+  state: "local"
+  blockedReason: null
+assets:
+  docker: true
+  image: "upload-labs-next/ingot-27:1"
+  attachments: 0
+  bytes: 0
+  writeup: true
+deploymentType: null
+deploymentPackageId: null
+layers: null
+targetScope: null
+runtime:
+  port: 18427
+  memoryMb: 512
+  cpu: 1
+  buildContext: "systems/ingot-repo"
+  dockerfile: "levels/27-ingest-scan/docker/Dockerfile"
+  flagInjection: "PALA_FLAG > FLAG > LAB_FLAG"
+provenance:
+  archivedAt: "2026-12-08"
+  archivedBy: "upload-labs-next"
+  sourcePath: "systems/ingot-repo/levels/27-ingest-scan"
+  sha256: "70082887cef0a4eabdb67498a8e15220ca6e553ff86a31939adfc0b120b41810"
+notes: null

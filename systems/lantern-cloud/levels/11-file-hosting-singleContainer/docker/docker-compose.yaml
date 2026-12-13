@@ -1,0 +1,17 @@
+name: upload-labs-next-11-file-hosting-singlecontainer
+services:
+  lantern-11-single:
+    build:
+      context: ../../..
+      dockerfile: levels/11-file-hosting-singleContainer/docker/Dockerfile
+    image: upload-labs-next/lantern-11-single:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      EDGE_PUBLIC_URL: "/"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-18011}:8080"
+    mem_limit: 512m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

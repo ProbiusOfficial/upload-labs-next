@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Quire Docs{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='quire.css') }}">
+</head>
+<body>
+  <div class="qd-app">
+    <aside class="qd-sidebar">
+      <div class="qd-sidebar-header">
+        <div class="qd-workspace"><span class="logo">Q</span> Quire Docs</div>
+      </div>
+      <nav class="qd-sidebar-nav">
+        <div class="qd-nav-section">文档</div>
+        <a class="qd-nav-item" href="/"><span class="icon">🏠</span> 转换作业</a>
+        <a class="qd-nav-item" href="/upload"><span class="icon">📄</span> PDF 预览</a>
+      </nav>
+      <div class="qd-sidebar-footer">Quire Docs v1.0</div>
+    </aside>
+    <main class="qd-main">
+      <div class="qd-topbar">
+        <div class="qd-breadcrumb">
+          <a href="/">Quire Docs</a>
+          <span class="sep">/</span>
+          <span class="current">{% block breadcrumb %}转换作业{% endblock %}</span>
+        </div>
+        <div class="qd-topbar-actions">
+          <a class="qd-btn secondary" href="/upload">PDF 预览</a>
+        </div>
+      </div>
+      <div class="qd-content">
+        {% block content %}{% endblock %}
+      </div>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='quire.js') }}"></script>
+</body>
+</html>

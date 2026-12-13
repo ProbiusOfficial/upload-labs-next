@@ -1,0 +1,18 @@
+name: upload-labs-next-39-version-research
+services:
+  folio-39:
+    build:
+      context: ../../..
+      dockerfile: levels/39-version-research/docker/Dockerfile
+    image: upload-labs-next/folio-39:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+      LAB_VAR: /var/www/html/var
+      LAB_MATERIALS: /srv/materials
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8139}:80"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

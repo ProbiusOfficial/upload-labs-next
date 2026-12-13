@@ -1,0 +1,5 @@
+{
+  "context": "systems/quire-docs/levels/24-backup-restore",
+  "dockerfile": "docker/Dockerfile",
+  "image": "upload-labs-next/quire-24:1"
+}

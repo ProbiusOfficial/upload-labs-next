@@ -1,0 +1,8 @@
+{
+  "name": "lantern-12",
+  "private": true,
+  "dependencies": {
+    "@hapi/content": "6.0.0",
+    "busboy": "1.6.0"
+  }
+}

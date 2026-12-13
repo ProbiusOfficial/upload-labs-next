@@ -1,0 +1,5 @@
+{
+  "context": "systems/anvil-ops",
+  "dockerfile": "levels/17A-ticket-attach/docker/Dockerfile",
+  "image": "upload-labs-next/anvil-17a:1"
+}

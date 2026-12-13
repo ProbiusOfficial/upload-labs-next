@@ -1,0 +1,5 @@
+{
+  "context": "systems/loom-files",
+  "dockerfile": "levels/31-config-snapshot/docker/Dockerfile",
+  "image": "upload-labs-next/loom-31:1"
+}

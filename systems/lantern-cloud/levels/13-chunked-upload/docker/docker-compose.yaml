@@ -1,0 +1,57 @@
+name: upload-labs-next-13-chunked-upload
+services:
+  lantern-13-app:
+    build:
+      context: ../../..
+      dockerfile: levels/13-chunked-upload/docker/Dockerfile
+    image: upload-labs-next/lantern-13:1
+    environment:
+      EDGE_PUBLIC_URL: "http://127.0.0.1:${LAB_EDGE_PORT:-9113}"
+    expose:
+      - "8080"
+    volumes:
+      - sites:/srv/sites
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-13-gate:
+    image: nginx:alpine
+    depends_on:
+      lantern-13-app:
+        condition: service_healthy
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/gate.js:/etc/nginx/gate.js:ro
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8113}:80"
+    mem_limit: 128m
+    cpus: 0.3
+    security_opt:
+      - no-new-privileges:true
+
+  lantern-13-edge:
+    build:
+      context: ../../..
+      dockerfile: edge/Dockerfile
+    image: upload-labs-next/lantern-edge:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    ports:
+      - "127.0.0.1:${LAB_EDGE_PORT:-9113}:80"
+    volumes:
+      - sites:/var/www/html
+    mem_limit: 192m
+    cpus: 0.4
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  sites:

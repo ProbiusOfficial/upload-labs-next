@@ -1,0 +1,30 @@
+name: upload-labs-next-09-feedback
+services:
+  waf:
+    build:
+      context: ..
+      dockerfile: docker/waf.Dockerfile
+    image: upload-labs-next/folio-09-waf:1
+    environment:
+      BACKEND_HOST: app
+      BACKEND_PORT: "80"
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8089}:8000"
+    depends_on:
+      - app
+    mem_limit: 128m
+    cpus: 0.25
+    security_opt:
+      - no-new-privileges:true
+  app:
+    build:
+      context: ../../..
+      dockerfile: levels/09-feedback/docker/Dockerfile
+    image: upload-labs-next/folio-09:1
+    environment:
+      LAB_FLAG: "${LAB_FLAG-}"
+      PALA_FLAG: "${PALA_FLAG:-}"
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true

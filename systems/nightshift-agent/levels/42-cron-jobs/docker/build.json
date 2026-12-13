@@ -1,0 +1,5 @@
+{
+  "context": "systems/nightshift-agent",
+  "dockerfile": "levels/42-cron-jobs/docker/Dockerfile",
+  "image": "upload-labs-next/nightshift-42:1"
+}
