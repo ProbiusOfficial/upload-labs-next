@@ -30,10 +30,11 @@ systems/         10 个已实现的系统目录（11 个系统中 Pivot Portal �
       src/               关卡源码与内部测试素材
       attachments/       选手可下载素材
       checks/            验收脚本与健康检查
-challenges/jeopardy/upload-labs-next/  指向题目原目录的相对软链接
+challenges/jeopardy/upload-labs-next/  本地按需重建的相对软链接（不入仓）
 CATALOG.json     Ktesis 生成的派生目录
 config.yaml      Ktesis 工作区配置
 TAXONOMY.yaml    Ktesis 标签词表
+infra/link_challenges.sh  本地重建 Ktesis 关卡软链接
 infra/build.sh   构建全部镜像
 infra/test.sh    逐关验收
 ```
@@ -49,7 +50,7 @@ bash checks/smoke.sh
 docker compose -f docker/docker-compose.yaml down -v
 ```
 
-Ktesis 工作区根为本仓库。`challenges/jeopardy/upload-labs-next/01-media-library` 是指向关卡原目录的相对软链接，`CATALOG.json` 由 Ktesis 的 `tools/merge_workspace_challenges.py --workspace <本仓库路径>` 生成。设置 `KTESIS_WORKSPACE` 为本仓库路径即可加载题库；本项目没有独立原始备份，无需设置 `KTESIS_ARCHIVE`。动态 flag 通过 `PALA_FLAG` 注入；本地可用 `LAB_FLAG`，未注入则入口拒绝启动。
+Ktesis 工作区根为本仓库。`challenges/` 下指向关卡原目录的相对软链接不入仓；clone 后如需 Ktesis 工作区，运行 `bash infra/link_challenges.sh` 在本地重建（可重复运行）。`CATALOG.json` 由 Ktesis 的 `tools/merge_workspace_challenges.py --workspace <本仓库路径>` 生成。设置 `KTESIS_WORKSPACE` 为本仓库路径即可加载题库；本项目没有独立原始备份，无需设置 `KTESIS_ARCHIVE`。动态 flag 通过 `PALA_FLAG` 注入；本地可用 `LAB_FLAG`，未注入则入口拒绝启动。
 
 ## 加一关的检查表
 
@@ -62,7 +63,7 @@ Ktesis 工作区根为本仓库。`challenges/jeopardy/upload-labs-next/01-media
 
 ## 状态
 
-见 `docs/level-index.md`。39 个非 Windows 关卡与 9 个单容器变体均已采用 Ktesis 六件套结构；`challenges/jeopardy/upload-labs-next/` 以相对软链接指向各关原目录，`CATALOG.json` 共 48 条。01 样板端到端复跑 23 项；9 个变体全部实测通过：09=15、11=30、12=31、13=37、14=27、15=18、19=26、37=50、43=64。39 关与 9 个变体均通过各自 `solve.sh` 验收；抽查 01/08/17A/41/29/37-singleContainer 全绿。
+见 `docs/level-index.md`。39 个非 Windows 关卡与 9 个单容器变体均已采用 Ktesis 六件套结构；本地运行 `bash infra/link_challenges.sh` 可在 `challenges/jeopardy/upload-labs-next/` 重建指向各关原目录的相对软链接，`CATALOG.json` 共 48 条。01 样板端到端复跑 23 项；9 个变体全部实测通过：09=15、11=30、12=31、13=37、14=27、15=18、19=26、37=50、43=64。39 关与 9 个变体均通过各自 `solve.sh` 验收；抽查 01/08/17A/41/29/37-singleContainer 全绿。
 
 ## 多服务关与 29
 

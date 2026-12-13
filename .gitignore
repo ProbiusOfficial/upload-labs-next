@@ -1,4 +1,5 @@
 .ktesis/
+challenges/
 .env
 .env.*
 __pycache__/
